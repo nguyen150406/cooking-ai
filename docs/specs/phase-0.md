@@ -53,7 +53,7 @@ cooking-ai/
 - DoD: viết `docs/learning/phase-0.md` phần đầu: mỗi công cụ 2 dòng "là gì, dùng để làm gì ở dự án này".
 
 ### 0.3 Repo
-- [ ] `git init`, `.gitignore` (Python + Node + `.env`), `README.md` 10 dòng, cấu trúc thư mục ở trên, commit đầu, push lên GitHub private.
+- [x] `git init`, `.gitignore` (Python + Node + `.env`), `README.md` 10 dòng, cấu trúc thư mục ở trên, commit đầu, push lên GitHub private.
 - DoD: `git log` có commit; repo trên GitHub; `.env` không bao giờ được commit (kiểm tra bằng `git check-ignore .env`).
 
 ### 0.4 Backend skeleton
