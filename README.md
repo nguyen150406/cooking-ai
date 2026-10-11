@@ -1,0 +1,9 @@
+# Cooking AI
+
+Trợ lý nấu ăn cho gia đình: quản lý pantry, lên thực đơn theo ngân sách, đi chợ, nấu và học từ phản hồi.
+
+- Người dùng đầu tiên: gia đình của chủ dự án.
+- Stack: FastAPI (Python 3.12, uv) · Next.js · Postgres (Supabase) · Claude API.
+- Sản phẩm: [COOKING_AI_AGENT_MASTER_BRIEF.md](COOKING_AI_AGENT_MASTER_BRIEF.md)
+- Lộ trình: [ROADMAP.md](ROADMAP.md) · Spec từng phase: [docs/specs/](docs/specs/)
+- Luật làm việc với coding agent: [CLAUDE.md](CLAUDE.md)
