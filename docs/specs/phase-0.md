@@ -57,9 +57,9 @@ cooking-ai/
 - DoD: `git log` có commit; repo trên GitHub; `.env` không bao giờ được commit (kiểm tra bằng `git check-ignore .env`).
 
 ### 0.4 Backend skeleton
-- [ ] `uv init` trong `backend/`, thêm `fastapi`, `uvicorn`, `pydantic-settings`, dev: `pytest`, `httpx`, `ruff`.
-- [ ] `GET /health` trả `{"status": "ok"}`. Config đọc từ env bằng `pydantic-settings`.
-- [ ] Một test gọi `/health` bằng `TestClient`.
+- [x] `uv init` trong `backend/`, thêm `fastapi`, `uvicorn`, `pydantic-settings`, dev: `pytest`, `httpx2` (ADR-002), `ruff`.
+- [x] `GET /health` trả `{"status": "ok"}`. Config đọc từ env bằng `pydantic-settings`.
+- [x] Một test gọi `/health` bằng `TestClient`.
 - DoD: `uv run pytest -q` xanh, `uv run ruff check .` sạch, `uv run uvicorn app.main:app --reload` chạy.
 
 ### 0.5 Database local + migration
