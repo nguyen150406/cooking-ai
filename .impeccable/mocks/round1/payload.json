@@ -1,0 +1,160 @@
+{
+ "title": "Chọn phong cách cho app nấu ăn",
+ "question": "Mỗi thẻ là một hướng phong cách, vẽ thử màn \"Hôm nay\" trên điện thoại (dữ liệu minh họa). Bấm vào hình để xem bản đầy đủ. Chọn một hướng, hoặc bốc lại.",
+ "options": [
+  {
+   "id": "assigned",
+   "label": "Sàn gạch bông",
+   "kicker": "THE ROLL",
+   "lineage": "Gạch bông xi măng trong nhà và bếp Việt",
+   "thesis": "Tuần ăn lát như sàn gạch bông: mỗi ngày một viên, hoa văn cho biết bữa đã lên kế hoạch, đã mua hay đã nấu.",
+   "palette": [
+    "#1F3349",
+    "#EDEAE3",
+    "#3E8A7E",
+    "#C8913A",
+    "#B5452F"
+   ],
+   "materials": [
+    "gạch xi măng ép màu",
+    "hoa văn hình học lặp"
+   ],
+   "viewport": "Dải 7 viên gạch (T2–CN) trên cùng, hôm nay nổi lên; bên dưới là hai bữa hôm nay, cảnh báo sắp hết hạn, ngân sách tuần; thanh điều hướng 5 mục ở đáy.",
+   "risk": "Hoa văn có thể thành giấy dán tường trang trí nếu không mã hóa trạng thái thật; 7 viên trên điện thoại khá nhỏ.",
+   "raised": [
+    {
+     "from": "challenger-botanical",
+     "raise": "Mọi số lượng và hạn dùng vẽ cùng một thang chia, cùng đường chân, để so sánh thật giữa các món."
+    }
+   ],
+   "html": ".impeccable/mocks/decision/assigned.html",
+   "htmlFrame": "390x844"
+  },
+  {
+   "id": "model-pick",
+   "label": "Mâm cơm nhà mình",
+   "kicker": "IMPECCABLE’S PICK",
+   "lineage": "Mâm cơm gia đình Việt: cơm giữa, canh – mặn – rau quanh",
+   "thesis": "Mỗi bữa là một mâm nhìn từ trên xuống: app xếp món theo đúng cách người Việt dọn mâm, không phải một danh sách.",
+   "palette": [
+    "#2B2F31",
+    "#E6E8E6",
+    "#B7652A",
+    "#4E8A3E",
+    "#D8A23A"
+   ],
+   "materials": [
+    "mâm nhôm",
+    "bát sứ",
+    "màu của chính món ăn"
+   ],
+   "viewport": "Mâm tròn của bữa sắp tới chiếm nửa trên: bát cơm giữa, ô canh – mặn – rau quanh, ô trống viền đứt là chưa có món; bên dưới là hết hạn và ngân sách.",
+   "risk": "Gần với hình ảnh đồ ăn quen thuộc của nhiều app; vẽ yếu tay sẽ thành biểu đồ tròn dễ thương thay vì công cụ.",
+   "html": ".impeccable/mocks/decision/model-pick.html",
+   "htmlFrame": "390x844"
+  },
+  {
+   "id": "challenger-coupon",
+   "label": "Cuống vé",
+   "verdict": "competitive",
+   "lineage": "Ví vé máy bay thời jet-age, ghép với món ăn và đồ đi chợ",
+   "thesis": "Mỗi món, mỗi đồ cần mua là một cuống vé; trạng thái đóng dấu lên vé: ĐÃ MUA, ĐÃ NẤU, HỦY — không gì biến mất.",
+   "palette": [
+    "#1D2B5A",
+    "#FBFBF8",
+    "#C8322B",
+    "#5B3E8E"
+   ],
+   "materials": [
+    "giấy vé kẻ ô",
+    "số in than tím",
+    "dấu mộc đỏ"
+   ],
+   "viewport": "Xấp cuống vé của bữa hôm nay xếp chồng, mỗi vé một món với ô giá ước tính; vé đã xong mang dấu; đáy là điều hướng chuẩn.",
+   "case": "Ghép tốt: trạng thái đóng dấu khớp với \"AI đề xuất → người xác nhận\"; thua ở độ gần gũi với gia đình Việt.",
+   "risk": "Thành hóa trang vé máy bay nếu dấu mộc lấn át thông tin.",
+   "hero": "https://impeccable.style/worlds/cards/vernacular-ephemera-jet-age-ticket-wallet-hero.webp",
+   "board": "https://impeccable.style/worlds/cards/vernacular-ephemera-jet-age-ticket-wallet.webp",
+   "html": ".impeccable/mocks/decision/challenger-coupon.html",
+   "htmlFrame": "390x844"
+  },
+  {
+   "id": "challenger-transit",
+   "label": "Tuyến nguyên liệu",
+   "verdict": "competitive",
+   "lineage": "Bản đồ metro men xanh đêm, ghép với kế hoạch tuần",
+   "thesis": "Mỗi nguyên liệu là một tuyến chạy qua các ngày; nơi hai món dùng chung là ga đổi tuyến, cuối tuyến là ngày hết hạn.",
+   "palette": [
+    "#14213D",
+    "#F4F4F0",
+    "#D7263D",
+    "#2E5EAA",
+    "#F2A541",
+    "#3B9C5A"
+   ],
+   "materials": [
+    "men sứ",
+    "đường kẻ 45°/90°",
+    "vòng ga đổi tuyến"
+   ],
+   "viewport": "Bản đồ tuần thu gọn ở trên: các tuyến nguyên liệu qua T2–CN, tuyến sắp hết hạn sáng nhất; dưới là bữa hôm nay.",
+   "case": "Ghép tốt: cho thấy rõ nguyên liệu dùng lại và hết hạn qua cả tuần; thua ở độ gần gũi, và nền tối khó đọc ngoài nắng ở chợ.",
+   "risk": "Bản đồ dày đặc khi tuần nhiều món; nền tối kém ngoài nắng.",
+   "hero": "https://impeccable.style/worlds/cards/wayfinding-cartography-signage-midnight-transit-diagram-hero.webp",
+   "board": "https://impeccable.style/worlds/cards/wayfinding-cartography-signage-midnight-transit-diagram.webp",
+   "html": ".impeccable/mocks/decision/challenger-transit.html",
+   "htmlFrame": "390x844"
+  },
+  {
+   "id": "challenger-botanical",
+   "label": "Tập tranh thực vật",
+   "verdict": "declined",
+   "lineage": "Tập tranh một cây qua các mùa",
+   "thesis": "Mỗi nguyên liệu vẽ qua các giai đoạn: tươi, sắp hết hạn, hết hạn.",
+   "palette": [
+    "#F3EEE2",
+    "#6B4F3A",
+    "#4F7A3A",
+    "#B5302A"
+   ],
+   "materials": [
+    "giấy kem",
+    "nét sepia"
+   ],
+   "viewport": "Các tấm tranh cùng tỉ lệ xếp theo giai đoạn tươi.",
+   "case": "Ghép kém: đọc như tập tiêu bản, không phải công cụ trong bếp; nền kem + nét sepia là lối mòn của thể loại.",
+   "kept": "Giữ lại: so sánh cùng một thang chia, cùng đường chân.",
+   "risk": "Đẹp nhưng chậm, không hợp thao tác nhanh.",
+   "hero": "https://impeccable.style/worlds/cards/editorial-sequence-montage-botanical-folio-season-hero.webp"
+  }
+ ],
+ "reroll": {
+  "registers": [
+   "safer",
+   "bolder"
+  ]
+ },
+ "buildPath": {
+  "value": "code"
+ },
+ "canon": true,
+ "canonCard": {
+  "label": "Chuẩn của thể loại",
+  "thesis": "Giống các app nấu ăn phổ biến (Kitchen Stories, Mealime, Samsung Food), làm thật kỹ.",
+  "palette": [
+   "#FFFFFF",
+   "#1A1D1F",
+   "#2E9E5B"
+  ],
+  "materials": [
+   "nền trắng",
+   "thẻ bo tròn",
+   "ảnh món ăn lớn"
+  ],
+  "viewport": "Lời chào, thẻ món có ảnh lớn, danh sách cảnh báo, thanh tab ở đáy.",
+  "risk": "Giống hệt đối thủ; dự án chưa có ảnh món ăn thật (không được bịa) nên thẻ sẽ thiếu hình.",
+  "html": ".impeccable/mocks/decision/canon.html",
+  "htmlFrame": "390x844"
+ },
+ "steer": true
+}

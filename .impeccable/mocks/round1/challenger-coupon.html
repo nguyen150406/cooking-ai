@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Cuống vé — Hôm nay</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Roboto+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1D2B5A;--paper:#FBFBF8;--ground:#E3E6EE;--red:#B92A23;--carbon:#5B3E8E;--rule:#CBD0DC;--muted:#59627A}
+*{box-sizing:border-box}html,body{margin:0;width:390px;height:844px;overflow:hidden}
+body{font-family:"Barlow",sans-serif;background:var(--ground);color:var(--navy)}
+::selection{background:var(--carbon);color:#fff}
+.cap{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.num{font-family:"Roboto Mono",monospace;color:var(--carbon);font-weight:600;font-variant-numeric:tabular-nums}
+header{background:var(--navy);color:var(--paper);padding:48px 20px 18px}
+.top{display:flex;justify-content:space-between;align-items:baseline}
+h1{margin:0;font-size:32px;font-weight:700}
+.date{font-size:15px;color:#C5CCE0}
+.sub{margin-top:6px;font-size:14px;color:#AEB8D6}
+main{padding:14px 16px 0}
+.cp{position:relative;display:grid;grid-template-columns:70px 1fr;background:var(--paper);border-radius:4px;margin-bottom:12px;box-shadow:0 6px 14px -10px rgba(29,43,90,.5)}
+.cp::before,.cp::after{content:"";position:absolute;left:62px;width:16px;height:16px;border-radius:50%;background:var(--ground)}
+.cp::before{top:-8px}.cp::after{bottom:-8px}
+.stub{border-right:2px dashed var(--rule);padding:12px 8px;text-align:center}
+.stub b{display:block;font-size:22px;font-weight:700}.stub span{font-size:13px;color:var(--muted)}
+.body{padding:10px 14px 12px}
+.f{display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-bottom:1px solid var(--rule);font-size:14px;align-items:baseline}
+.f:last-child{border-bottom:0}.f .cap{font-size:13px;color:var(--muted)}
+.stamp{position:absolute;right:16px;top:14px;transform:rotate(-9deg);border:2px solid var(--red);color:var(--red);padding:2px 8px;font-size:18px;font-weight:700;border-radius:3px;opacity:.9}
+.miss{color:var(--red);font-weight:600}
+.add{margin-top:8px;width:100%;font:600 14px "Barlow",sans-serif;color:var(--paper);background:var(--navy);border:0;border-radius:4px;padding:9px}
+h2{margin:16px 4px 6px;font-size:20px;font-weight:700}
+table{width:100%;border-collapse:collapse;background:var(--paper);border-radius:4px;font-size:14px}
+th{text-align:left;font-weight:500;font-size:13px;color:var(--muted);padding:7px 12px;border-bottom:1px solid var(--rule)}
+td{padding:7px 12px;border-bottom:1px solid var(--rule)}tr:last-child td{border-bottom:0}
+.now{color:var(--red);font-weight:600}
+.fare{display:grid;grid-template-columns:1fr 1fr 1fr;background:var(--paper);border-radius:4px;margin-top:8px}
+.fare div{padding:8px 10px;border-right:1px solid var(--rule)}.fare div:last-child{border-right:0}
+.fare .cap{display:block;font-size:12px;color:var(--muted)}.fare .num{font-size:14px}
+nav{position:absolute;left:0;right:0;bottom:0;height:84px;background:var(--paper);border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(5,1fr);padding:10px 4px 24px}
+nav a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--muted);text-decoration:none}
+nav a.on{color:var(--navy);font-weight:600;box-shadow:inset 0 -2px 0 var(--red)}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.demo{position:absolute;right:20px;top:20px;font-size:11px;color:#8F9BC2}
+</style></head><body>
+<svg style="display:none"><symbol id="today" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="plan" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="pantry" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14M8 6v2M8 13v3"/></symbol>
+<symbol id="market" viewBox="0 0 24 24"><path d="M3 9h18l-2 11H5L3 9z"/><path d="M8 9l4-6 4 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></symbol></svg>
+<header><span class="demo">Dữ liệu minh họa</span>
+<div class="top"><h1 class="cap">Nhà Nguyễn</h1><span class="date">Thứ Ba, 13/10</span></div>
+<div class="sub">Hôm nay: 2 bữa · 1 việc đi chợ</div></header>
+<main>
+<div class="cp"><div class="stub"><b class="cap">Trưa</b><span>11:30</span></div>
+<div class="body"><span class="stamp cap">Đã mua</span>
+<div class="f"><span class="cap">Món</span><span>Canh chua cá lóc<br>Thịt kho trứng<br>Rau muống xào tỏi</span></div>
+<div class="f"><span class="cap">Ước tính</span><span class="num">142.000 ₫</span></div></div></div>
+<div class="cp"><div class="stub"><b class="cap">Tối</b><span>18:30</span></div>
+<div class="body">
+<div class="f"><span class="cap">Món</span><span>Đậu hũ sốt cà<br>Canh bí đỏ</span></div>
+<div class="f"><span class="cap">Thiếu</span><span class="miss">Cà chua · 2 quả</span></div>
+<div class="f"><span class="cap">Ước tính</span><span class="num">68.000 ₫</span></div>
+<button class="add">Thêm cà chua vào danh sách chợ</button></div></div>
+<h2 class="cap">Sắp hết hạn</h2>
+<table><tr><th>Món</th><th>Còn</th><th>Nơi để</th></tr>
+<tr><td>Đậu hũ · 2 bìa</td><td class="now">Hôm nay</td><td>Tủ lạnh</td></tr>
+<tr><td>Rau muống · 1 bó</td><td>1 ngày</td><td>Tủ lạnh</td></tr>
+<tr><td>Trứng gà · 2 quả</td><td>3 ngày</td><td>Kệ bếp</td></tr></table>
+<div class="fare"><div><span class="cap">Đã chi</span><span class="num">820.000 ₫</span></div><div><span class="cap">Còn dự kiến</span><span class="num">310.000 ₫</span></div><div><span class="cap">Hạn mức tuần</span><span class="num">1.200.000 ₫</span></div></div>
+</main>
+<nav><a class="on"><svg class="i"><use href="#today"/></svg>Hôm nay</a><a><svg class="i"><use href="#plan"/></svg>Thực đơn</a><a><svg class="i"><use href="#pantry"/></svg>Kho bếp</a><a><svg class="i"><use href="#market"/></svg>Đi chợ</a><a><svg class="i"><use href="#book"/></svg>Công thức</a></nav>
+</body></html>

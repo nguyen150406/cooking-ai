@@ -1,0 +1,33 @@
+{
+ "title": "Bố cục màn \"Hôm nay\" — tông ấm",
+ "question": "Cùng một tông màu ấm (nền ngà, điểm nhấn đất nung, tiêu đề chữ có chân). Ba cách sắp xếp màn \"Hôm nay\" khác nhau. Bấm vào hình để xem bản đầy đủ. Chọn một, hoặc bốc lại.",
+ "options": [
+  {"id":"s7-doi-chieu","label":"Đối chiếu kho ↔ bữa ăn","kicker":"THE ROLL",
+   "lineage":"Bảng đối chiếu: cần bao nhiêu, kho có bao nhiêu",
+   "thesis":"Màn đầu tiên trả lời một câu: hôm nay nấu được chưa — mỗi nguyên liệu một dòng, cần bao nhiêu, kho còn bao nhiêu.",
+   "palette":["#FAF8F3","#2B2722","#B5552F","#4F6F4A","#A8352A"],
+   "materials":["nền ngà","đường kẻ mảnh","số liệu căn cột"],
+   "viewport":"Hai bữa hôm nay thu gọn ở trên; bảng nguyên liệu cần/có ở giữa, dòng thiếu có nút thêm vào danh sách chợ; ngân sách ở dưới.",
+   "risk":"Thiên về số liệu; ít cảm giác \"bữa cơm\" hơn hai bố cục kia.",
+   "html":".impeccable/mocks/decision/s7-doi-chieu.html","htmlFrame":"390x844"},
+  {"id":"s3-tom-tat","label":"Ghi chú buổi sáng",
+   "lineage":"Mẩu ghi chú viết sẵn cho cả nhà",
+   "thesis":"Mở app là đọc một đoạn ngắn như lời nhắn: hôm nay ăn gì, thiếu gì, cái gì sắp hỏng — kèm nút làm ngay.",
+   "palette":["#FAF8F3","#2B2722","#B5552F","#4F6F4A","#A8352A"],
+   "materials":["nền ngà","đoạn văn chữ có chân","nút hành động trong câu"],
+   "viewport":"Đoạn tóm tắt chữ có chân chiếm nửa trên, các nút hành động ngay dưới câu liên quan; số liệu gọn ở dưới.",
+   "risk":"Đoạn tóm tắt cần AI viết (Phase 3 trở đi); trước đó phải ghép câu từ mẫu.",
+   "html":".impeccable/mocks/decision/s3-tom-tat.html","htmlFrame":"390x844"},
+  {"id":"s1-bua-ke-tiep","label":"Bữa kế tiếp",
+   "lineage":"Một bữa ăn được đặt ở trung tâm",
+   "thesis":"Bữa sắp tới chiếm cả nửa màn với tên món chữ lớn và nút \"Bắt đầu nấu\"; mọi thứ khác lùi xuống dưới.",
+   "palette":["#FAF8F3","#2B2722","#B5552F","#4F6F4A","#A8352A"],
+   "materials":["nền ngà","tên món chữ có chân cỡ lớn","nút đất nung"],
+   "viewport":"Khối bữa trưa lớn: tên món, trạng thái, chi phí ước tính, nút Bắt đầu nấu; dưới là bữa tối, sắp hết hạn, ngân sách.",
+   "risk":"Quen thuộc nhất trong ba; ít cho thấy cả ngày ngay từ đầu.",
+   "html":".impeccable/mocks/decision/s1-bua-ke-tiep.html","htmlFrame":"390x844"}
+ ],
+ "reroll": {"registers": ["safer","bolder"]},
+ "buildPath": {"value":"code"},
+ "steer": true
+}

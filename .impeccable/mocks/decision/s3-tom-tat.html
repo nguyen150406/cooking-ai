@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Ghi chú buổi sáng</title>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#FAF8F3;--sand:#F1ECE2;--ink:#2B2722;--muted:#6E665B;--line:#E4DDD0;--clay:#B5552F;--clay-deep:#9E4526;--clay-soft:#F4E3D8;--sage:#4F6F4A;--red:#A8352A}
+*{box-sizing:border-box}html,body{margin:0;width:390px;height:844px;overflow:hidden}
+body{font-family:"Be Vietnam Pro",sans-serif;background:var(--ivory);color:var(--ink);font-variant-numeric:tabular-nums}
+::selection{background:#F0D5C6}
+.top{padding:50px 22px 0}.top p{margin:0;font-size:14px;color:var(--muted)}
+h1{font-family:"Literata",serif;font-weight:500;font-size:32px;letter-spacing:-.01em;margin:4px 0 0}
+.note{margin:18px 22px 0;font-family:"Literata",serif;font-size:19px;line-height:1.55}
+.note p{margin:0 0 6px}.note b{font-weight:600}.note .warn{color:var(--red);font-weight:600}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px;font-family:"Be Vietnam Pro",sans-serif}
+.a{font-size:14px;font-weight:600;padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.a.pri{background:var(--clay);border-color:var(--clay);color:#fff}
+.cap{margin:-4px 22px 0;font-size:12px;color:var(--muted)}
+hr{border:0;border-top:1px solid var(--line);margin:18px 22px 4px}
+.r{display:flex;justify-content:space-between;align-items:baseline;margin:0 22px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.r span{color:var(--muted)}.r b{font-weight:600}
+.track{margin:10px 22px 0;height:6px;border-radius:3px;background:var(--line);display:flex;overflow:hidden}
+.track i{width:68%;background:var(--sage)}.track em{width:26%;background:#D9B98A}
+nav{position:absolute;left:0;right:0;bottom:0;height:84px;background:var(--sand);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:10px 4px 24px}
+nav a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--muted);text-decoration:none}
+nav a.on{color:var(--clay-deep);font-weight:600}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.demo{position:absolute;right:22px;top:22px;font-size:11px;color:var(--muted)}
+</style></head><body>
+<svg style="display:none"><symbol id="today" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="plan" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="pantry" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14M8 6v2M8 13v3"/></symbol>
+<symbol id="market" viewBox="0 0 24 24"><path d="M3 9h18l-2 11H5L3 9z"/><path d="M8 9l4-6 4 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></symbol></svg>
+<span class="demo">Dữ liệu minh họa</span>
+<div class="top"><p>Nhà Nguyễn</p><h1>Thứ Ba, 13/10</h1></div>
+<div class="note">
+<p>Trưa nay nấu <b>canh chua cá lóc</b>, <b>thịt kho trứng</b> và <b>rau muống xào tỏi</b>. Nguyên liệu đã đủ, ước tính 142.000 ₫.</p>
+<div class="acts"><span class="a pri">Bắt đầu nấu lúc 10:45</span><span class="a">Xem công thức</span></div>
+<p>Bữa tối còn <span class="warn">thiếu 2 quả cà chua</span> cho món đậu hũ sốt cà.</p>
+<div class="acts"><span class="a">Thêm vào danh sách chợ</span></div>
+<p><b>Đậu hũ</b> hết hạn hôm nay, đã nằm trong bữa tối.</p>
+</div>
+<p class="cap">Đoạn trên do trợ lý viết; mọi con số do hệ thống tính.</p>
+<hr>
+<div class="r"><b>Trưa · 11:30</b><span>142.000 ₫ ước tính</span></div>
+<div class="r"><b>Tối · 18:30</b><span>68.000 ₫ ước tính</span></div>
+<div class="r"><b>Tuần này</b><span>820.000 / 1.200.000 ₫ đã chi</span></div>
+<div class="track"><i></i><em></em></div>
+<nav><a class="on"><svg class="i"><use href="#today"/></svg>Hôm nay</a><a><svg class="i"><use href="#plan"/></svg>Thực đơn</a><a><svg class="i"><use href="#pantry"/></svg>Kho bếp</a><a><svg class="i"><use href="#market"/></svg>Đi chợ</a><a><svg class="i"><use href="#book"/></svg>Công thức</a></nav>
+</body></html>

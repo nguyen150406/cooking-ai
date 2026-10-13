@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Đối chiếu kho ↔ bữa ăn</title>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#FAF8F3;--sand:#F1ECE2;--ink:#2B2722;--muted:#6E665B;--line:#E4DDD0;--clay:#B5552F;--clay-deep:#9E4526;--sage:#4F6F4A;--ochre:#8A6420;--red:#A8352A;--red-soft:#F7E4DF}
+*{box-sizing:border-box}html,body{margin:0;width:390px;height:844px;overflow:hidden}
+body{font-family:"Be Vietnam Pro",sans-serif;background:var(--ivory);color:var(--ink);font-variant-numeric:tabular-nums}
+::selection{background:#F0D5C6}
+.top{padding:50px 20px 0}.top p{margin:0;font-size:14px;color:var(--muted)}
+h1{font-family:"Literata",serif;font-weight:500;font-size:32px;letter-spacing:-.01em;margin:4px 0 0}
+.meals{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 20px 0}
+.m{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+.m b{font-size:15px;font-weight:600}.m p{margin:3px 0 0;font-size:13px;color:var(--muted)}
+.st{display:inline-flex;align-items:center;gap:5px;margin-top:6px;font-size:13px;font-weight:600}
+.st i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.ok{color:var(--sage)}.bad{color:var(--red)}.soon{color:var(--ochre)}
+h2{font-family:"Literata",serif;font-weight:500;font-size:20px;margin:24px 20px 8px}
+table{width:calc(100% - 40px);margin:0 20px;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;font-weight:500;color:var(--muted);padding:0 0 6px;border-bottom:1px solid var(--line)}
+th.n,td.n{text-align:right;padding-right:12px}
+td{padding:8px 0;border-bottom:1px solid var(--line)}
+td.s{text-align:right;font-size:13px;font-weight:600;white-space:nowrap}
+tr.miss td{background:var(--red-soft)}tr.miss td:first-child{padding-left:8px;border-radius:8px 0 0 8px}tr.miss td:last-child{padding-right:8px;border-radius:0 8px 8px 0}
+svg.c{width:16px;height:16px;fill:none;stroke:var(--sage);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
+.btn{display:block;margin:12px 20px 0;text-align:center;background:var(--clay);color:#fff;font-weight:600;font-size:15px;padding:12px;border-radius:12px}
+.bud{margin:22px 20px 0;display:flex;justify-content:space-between;font-size:14px;color:var(--muted)}.bud b{color:var(--ink);font-size:17px;font-weight:600}
+.track{margin:8px 20px 0;height:6px;border-radius:3px;background:var(--line);display:flex;overflow:hidden}
+.track i{width:68%;background:var(--sage)}.track em{width:26%;background:#D9B98A}
+nav{position:absolute;left:0;right:0;bottom:0;height:84px;background:var(--sand);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:10px 4px 24px}
+nav a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--muted);text-decoration:none}
+nav a.on{color:var(--clay-deep);font-weight:600}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.demo{position:absolute;right:20px;top:22px;font-size:11px;color:var(--muted)}
+</style></head><body>
+<svg style="display:none"><symbol id="today" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="plan" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="pantry" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14M8 6v2M8 13v3"/></symbol>
+<symbol id="market" viewBox="0 0 24 24"><path d="M3 9h18l-2 11H5L3 9z"/><path d="M8 9l4-6 4 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol></svg>
+<span class="demo">Dữ liệu minh họa</span>
+<div class="top"><p>Thứ Ba, 13/10 · Nhà Nguyễn</p><h1>Hôm nay</h1></div>
+<div class="meals">
+<div class="m"><b>Trưa · 11:30</b><p>3 món · 142.000 ₫ ước tính</p><span class="st ok"><i></i>Đủ nguyên liệu</span></div>
+<div class="m"><b>Tối · 18:30</b><p>2 món · 68.000 ₫ ước tính</p><span class="st bad"><i></i>Thiếu 1 thứ</span></div>
+</div>
+<h2>Nguyên liệu cần hôm nay</h2>
+<table><tr><th>Nguyên liệu</th><th class="n">Cần</th><th class="n">Kho có</th><th></th></tr>
+<tr><td>Cá lóc</td><td class="n">500 g</td><td class="n">500 g</td><td class="s"><svg class="c"><use href="#ok"/></svg></td></tr>
+<tr><td>Thịt ba chỉ</td><td class="n">400 g</td><td class="n">450 g</td><td class="s"><svg class="c"><use href="#ok"/></svg></td></tr>
+<tr><td>Trứng gà</td><td class="n">4 quả</td><td class="n">6 quả</td><td class="s"><svg class="c"><use href="#ok"/></svg></td></tr>
+<tr><td>Rau muống</td><td class="n">1 bó</td><td class="n">1 bó</td><td class="s soon">hạn mai</td></tr>
+<tr><td>Đậu hũ</td><td class="n">2 bìa</td><td class="n">2 bìa</td><td class="s soon">hạn hôm nay</td></tr>
+<tr><td>Bí đỏ</td><td class="n">300 g</td><td class="n">800 g</td><td class="s"><svg class="c"><use href="#ok"/></svg></td></tr>
+<tr class="miss"><td><b>Cà chua</b></td><td class="n">2 quả</td><td class="n">0</td><td class="s bad">Thiếu</td></tr>
+</table>
+<span class="btn">Thêm cà chua vào danh sách chợ</span>
+<div class="bud"><span><b>820.000 ₫</b> đã chi tuần này</span><span>/ 1.200.000 ₫</span></div>
+<div class="track"><i></i><em></em></div>
+<nav><a class="on"><svg class="i"><use href="#today"/></svg>Hôm nay</a><a><svg class="i"><use href="#plan"/></svg>Thực đơn</a><a><svg class="i"><use href="#pantry"/></svg>Kho bếp</a><a><svg class="i"><use href="#market"/></svg>Đi chợ</a><a><svg class="i"><use href="#book"/></svg>Công thức</a></nav>
+</body></html>

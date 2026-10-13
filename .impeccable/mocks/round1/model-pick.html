@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Mâm cơm nhà mình — Hôm nay</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--char:#2B2F31;--alu:#E6E8E6;--alu2:#DCE0DF;--caramel:#A85A22;--herb:#336626;--amber:#D8A23A;--red:#97301F;--muted:#4C5457;--white:#FFFFFF}
+*{box-sizing:border-box}html,body{margin:0;width:390px;height:844px;overflow:hidden}
+body{font-family:"Lexend",sans-serif;background:var(--alu);color:var(--char);font-variant-numeric:tabular-nums}
+::selection{background:var(--amber)}
+.top{display:flex;justify-content:space-between;align-items:baseline;padding:50px 20px 0}
+h1{margin:0;font-size:26px;font-weight:600;letter-spacing:-.02em}
+.date{font-size:14px;color:var(--muted)}
+.seg{display:grid;grid-template-columns:1fr 1fr;margin:16px 20px 0;background:var(--alu2);border-radius:10px;padding:3px}
+.seg span{text-align:center;padding:8px 0;font-size:14px;border-radius:8px;color:var(--muted)}
+.seg .on{background:var(--white);color:var(--char);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.seg small{color:var(--red);font-weight:500}
+.tray{position:relative;width:310px;height:310px;margin:16px auto 0;border-radius:50%;
+background:radial-gradient(circle,#F2F3F2 0 88%,#C3C8C7 89% 90%,#EDEFEE 91% 96%,#B9BEBD 97%);box-shadow:0 14px 28px -16px rgba(0,0,0,.45)}
+.p{position:absolute;border-radius:50%;background:var(--white);display:flex;align-items:center;justify-content:center;text-align:center;
+font-size:13px;font-weight:500;line-height:1.25;padding:14px;box-shadow:inset 0 0 0 7px var(--rim),inset 0 0 0 8px #fff,0 3px 6px -2px rgba(0,0,0,.25)}
+.canh{--rim:#CFE3C9;left:36px;top:40px;width:104px;height:104px}
+.kho{--rim:#EBCDB3;left:175px;top:45px;width:100px;height:100px}
+.rau{--rim:#C9E0C0;left:105px;top:193px;width:100px;height:100px}
+.com{--rim:#E3E8F2;left:120px;top:120px;width:70px;height:70px;font-weight:600}
+.mam{--rim:#F0DDB0;left:212px;top:180px;width:40px;height:40px;font-size:11px;padding:0}
+.sum{display:flex;justify-content:space-between;align-items:center;margin:16px 20px 0}
+.sum b{font-size:20px;font-weight:600}.sum small{display:block;font-size:12px;color:var(--muted)}
+.go{background:var(--char);color:#fff;font:600 15px "Lexend",sans-serif;border:0;border-radius:10px;padding:12px 18px}
+.ok{color:var(--herb);font-weight:600}
+h2{font-size:17px;font-weight:600;margin:22px 20px 6px}
+ul{list-style:none;margin:0;padding:0 20px}
+li{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--alu2);font-size:15px}
+li span{color:var(--muted);font-size:14px}li .now{color:var(--red);font-weight:600}
+.bud{margin:0 20px;font-size:14px;display:flex;justify-content:space-between}
+.track{margin:8px 20px 0;height:8px;border-radius:4px;background:var(--alu2);overflow:hidden;display:flex}
+.track i{display:block;width:68%;background:var(--herb)}.track em{display:block;width:26%;background:var(--amber)}
+nav{position:absolute;left:0;right:0;bottom:0;height:84px;background:var(--char);display:grid;grid-template-columns:repeat(5,1fr);padding:10px 4px 24px}
+nav a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:#B9C0C2;text-decoration:none}
+nav a.on{color:var(--amber);font-weight:600}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.demo{position:absolute;right:20px;top:22px;font-size:11px;color:var(--muted)}
+</style></head><body>
+<svg style="display:none"><symbol id="today" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="plan" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="pantry" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14M8 6v2M8 13v3"/></symbol>
+<symbol id="market" viewBox="0 0 24 24"><path d="M3 9h18l-2 11H5L3 9z"/><path d="M8 9l4-6 4 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></symbol></svg>
+<span class="demo">Dữ liệu minh họa</span>
+<div class="top"><h1>Nhà Nguyễn</h1><span class="date">Thứ Ba, 13/10</span></div>
+<div class="seg"><span class="on">Trưa · 11:30</span><span>Tối · 18:30 <small>thiếu 1</small></span></div>
+<div class="tray">
+<div class="p canh">Canh chua cá lóc</div>
+<div class="p kho">Thịt kho trứng</div>
+<div class="p rau">Rau muống xào tỏi</div>
+<div class="p com">Cơm</div>
+<div class="p mam">Mắm</div>
+</div>
+<div class="sum"><div><b>142.000 ₫</b><small>ước tính · <span class="ok">đã mua đủ</span></small></div><button class="go">Bắt đầu nấu</button></div>
+<h2>Sắp hết hạn</h2>
+<ul><li>Đậu hũ · 2 bìa<span class="now">hôm nay</span></li><li>Rau muống · 1 bó<span>ngày mai</span></li><li>Trứng gà · 2 quả<span>còn 3 ngày</span></li></ul>
+<h2>Ngân sách tuần</h2>
+<div class="bud"><span><b>820.000 ₫</b> đã chi</span><span>/ 1.200.000 ₫</span></div>
+<div class="track"><i></i><em></em></div>
+<nav><a class="on"><svg class="i"><use href="#today"/></svg>Hôm nay</a><a><svg class="i"><use href="#plan"/></svg>Thực đơn</a><a><svg class="i"><use href="#pantry"/></svg>Kho bếp</a><a><svg class="i"><use href="#market"/></svg>Đi chợ</a><a><svg class="i"><use href="#book"/></svg>Công thức</a></nav>
+</body></html>

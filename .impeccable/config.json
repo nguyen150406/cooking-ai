@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/s*.html"
+        ],
+        "createdAt": "2026-10-13T08:32:08.183Z",
+        "reason": "user pinned a warm Claude-like tone in chat 2026-10-13; recorded in PRODUCT.md Brand Commitments"
+      }
+    ]
+  }
+}

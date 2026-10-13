@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Tuyến nguyên liệu — Hôm nay</title>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#14213D;--panel:#1C2C4F;--porc:#F4F4F0;--muted:#A9B4CC;--scarlet:#EF3B4A;--cobalt:#5B8BE0;--amber:#F2A541;--green:#4DB26E;--scarlet-text:#FF6B76;--rule:#2C3E66}
+*{box-sizing:border-box}html,body{margin:0;width:390px;height:844px;overflow:hidden}
+body{font-family:"Fira Sans",sans-serif;background:var(--night);color:var(--porc);font-variant-numeric:tabular-nums}
+::selection{background:var(--amber);color:var(--night)}
+.top{display:flex;justify-content:space-between;align-items:baseline;padding:50px 20px 0}
+h1{margin:0;font-size:28px;font-weight:600;letter-spacing:-.01em}
+.date{font-size:14px;color:var(--muted)}
+h2{font-size:18px;font-weight:600;margin:18px 20px 8px}
+.map{display:block;margin:0 auto}
+.map text{font-family:"Fira Sans",sans-serif;font-size:12px;fill:var(--porc)}
+.map .lbl{font-weight:600}
+.meal{display:grid;grid-template-columns:52px 1fr auto;gap:10px;margin:0 16px 8px;padding:12px;background:var(--panel);border-radius:6px}
+.when b{display:block;font-size:16px}.when span{font-size:12px;color:var(--muted)}
+.dish{font-size:15px;line-height:1.4}
+.chip{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:12px;font-weight:600}
+.chip i{width:10px;height:10px;border-radius:50%;border:2px solid currentColor}
+.ok{color:var(--green)}.bad{color:var(--scarlet-text)}
+.cost{text-align:right;font-size:15px;font-weight:600}.cost small{display:block;font-size:11px;font-weight:400;color:var(--muted)}
+.bud{margin:14px 20px 0;display:flex;justify-content:space-between;font-size:14px;color:var(--muted)}.bud b{color:var(--porc);font-size:17px}
+.track{margin:8px 20px 0;height:6px;border-radius:3px;background:var(--rule);display:flex;overflow:hidden}
+.track i{width:68%;background:var(--green)}.track em{width:26%;background:var(--amber)}
+nav{position:absolute;left:0;right:0;bottom:0;height:84px;background:#0F1A31;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(5,1fr);padding:10px 4px 24px}
+nav a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--muted);text-decoration:none}
+nav a.on{color:var(--amber);font-weight:600}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.demo{position:absolute;right:20px;top:22px;font-size:11px;color:var(--muted)}
+</style></head><body>
+<svg style="display:none"><symbol id="today" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="plan" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="pantry" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14M8 6v2M8 13v3"/></symbol>
+<symbol id="market" viewBox="0 0 24 24"><path d="M3 9h18l-2 11H5L3 9z"/><path d="M8 9l4-6 4 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></symbol></svg>
+<span class="demo">Dữ liệu minh họa</span>
+<div class="top"><h1>Nhà Nguyễn</h1><span class="date">Thứ Ba, 13/10</span></div>
+<h2>Nguyên liệu trong tuần</h2>
+<svg class="map" width="360" height="226" viewBox="0 0 360 226" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 200H346" stroke="#2C3E66" stroke-width="2"/>
+<g stroke="#A9B4CC" stroke-width="2"><path d="M30 194v12M126 194v12M174 194v12M222 194v12M270 194v12M318 194v12"/></g>
+<path d="M78 192v16" stroke="#F2A541" stroke-width="3"/>
+<path d="M14 40H18L78 100" stroke="#EF3B4A" stroke-width="7"/>
+<path d="M14 130H48L78 100" stroke="#5B8BE0" stroke-width="5"/>
+<path d="M14 160H18L78 100L108 70H126" stroke="#4DB26E" stroke-width="5"/>
+<path d="M78 100H222" stroke="#F2A541" stroke-width="5"/>
+<path d="M78 100V168" stroke="#F4F4F0" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M126 62v16M222 92v16" stroke="#F4F4F0" stroke-width="3"/>
+<circle cx="78" cy="168" r="6" fill="#14213D" stroke="#F4F4F0" stroke-width="2"/>
+<circle cx="78" cy="100" r="11" fill="#F4F4F0" stroke="#14213D" stroke-width="3"/>
+<text x="16" y="30" class="lbl" style="fill:#FF6B76">Đậu hũ · hết hạn hôm nay</text>
+<text x="16" y="122">Cá lóc · dùng trưa nay</text>
+<text x="136" y="74">Rau muống · mai</text>
+<text x="230" y="104">Trứng · còn 3 ngày</text>
+<text x="90" y="172">Cà chua · cần mua</text>
+<text x="20" y="222">T2</text><text x="68" y="222" class="lbl" style="fill:#F2A541">T3</text><text x="116" y="222">T4</text><text x="164" y="222">T5</text><text x="212" y="222">T6</text><text x="260" y="222">T7</text><text x="306" y="222">CN</text>
+</svg>
+<h2>Hôm nay</h2>
+<div class="meal"><div class="when"><b>Trưa</b><span>11:30</span></div>
+<div><div class="dish">Canh chua cá lóc · Thịt kho trứng · Rau muống xào tỏi</div><span class="chip ok"><i></i>Đã mua đủ</span></div>
+<div class="cost">142.000 ₫<small>ước tính</small></div></div>
+<div class="meal"><div class="when"><b>Tối</b><span>18:30</span></div>
+<div><div class="dish">Đậu hũ sốt cà · Canh bí đỏ</div><span class="chip bad"><i></i>Thiếu cà chua</span></div>
+<div class="cost">68.000 ₫<small>ước tính</small></div></div>
+<div class="bud"><span><b>820.000 ₫</b> đã chi tuần này</span><span>/ 1.200.000 ₫</span></div>
+<div class="track"><i></i><em></em></div>
+<nav><a class="on"><svg class="i"><use href="#today"/></svg>Hôm nay</a><a><svg class="i"><use href="#plan"/></svg>Thực đơn</a><a><svg class="i"><use href="#pantry"/></svg>Kho bếp</a><a><svg class="i"><use href="#market"/></svg>Đi chợ</a><a><svg class="i"><use href="#book"/></svg>Công thức</a></nav>
+</body></html>
