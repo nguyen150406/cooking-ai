@@ -21,7 +21,7 @@ Trạng thái: ⬜ chưa làm · 🟨 đang làm · ✅ xong (cập nhật khi �
 |---|---|---|---|---|---|
 | 0 | Nền tảng | Học công cụ; repo; backend skeleton; Postgres Docker + Alembic; Supabase Auth + JWT; frontend skeleton + login; CI; deploy; PLAN.md | Git, Python/uv, FastAPI, SQL, Docker, auth flow, deploy | 2 | ⬜ |
 | 1 | Household | users, households, household_users, members, preferences; dependency kiểm quyền; test 403; onboarding UI | multi-tenant, FastAPI dependency, quan hệ SQL | 1,5 | ⬜ |
-| 2 | Pantry | Seed ingredients/aliases/units/giá; unit normalization; pantry_lots form; FEFO; purchases; expiry view | pure function + test, transaction | 2 | ⬜ |
+| 2 | Pantry | Seed ingredients/aliases/units/giá; unit normalization; pantry_lots form; FEFO; purchases; expiry view; PWA cài lên màn hình chính trước khi cả nhà dùng (ADR-006) | pure function + test, transaction | 2 | ⬜ |
 | 3 | AI #1: parse pantry | LLM client abstraction; prompt versioning; structured output; draft → confirm; alias matching; eval 20 câu; usage log | structured output, prompt eval, HITL | 1 | ⬜ |
 | 4 | Recipes | recipes/versions/ingredients/steps; family recipe → version; cost + scaling; seed 200–300 recipe qua Batch API + duyệt; search SQL | versioning, Batch API, duyệt dữ liệu | 2 | ⬜ |
 | 5 | Recipe RAG | EmbeddingClient + ADR; recipe_embeddings + HNSW; hybrid retrieval; retrieval eval recall@k | RAG thật | 1,5 | ⬜ |
