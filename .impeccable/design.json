@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-13T16:16:28Z",
+  "title": "Design System: Mâm",
+  "extensions": {
+    "colorMeta": {
+      "clay": {
+        "role": "primary",
+        "displayName": "Đất nung",
+        "canonical": "#B5552F",
+        "tonalRamp": [
+          "#1A0400",
+          "#421503",
+          "#712602",
+          "#9E4018",
+          "#C4633D",
+          "#EB865F",
+          "#FCB69C",
+          "#FFE9E2"
+        ]
+      },
+      "clay-deep": {
+        "role": "primary",
+        "displayName": "Đất nung sẫm",
+        "canonical": "#9E4526",
+        "tonalRamp": [
+          "#1A0400",
+          "#451100",
+          "#722404",
+          "#9B4223",
+          "#C16445",
+          "#E88867",
+          "#FDB59D",
+          "#FEEAE3"
+        ]
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Ngà",
+        "canonical": "#FAF8F3",
+        "tonalRamp": [
+          "#0C0B08",
+          "#262521",
+          "#43423E",
+          "#63615D",
+          "#84827E",
+          "#A7A5A0",
+          "#CBC9C4",
+          "#F0EEE9"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Kem",
+        "canonical": "#F0EBE2",
+        "tonalRamp": [
+          "#0E0B06",
+          "#28251E",
+          "#45413A",
+          "#656159",
+          "#86827A",
+          "#A9A49C",
+          "#CDC8C0",
+          "#F3EEE5"
+        ]
+      },
+      "field-white": {
+        "role": "neutral",
+        "displayName": "Trắng ô nhập",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Mực",
+        "canonical": "#1F1C19",
+        "tonalRamp": [
+          "#0D0B08",
+          "#282421",
+          "#45413E",
+          "#64605D",
+          "#85827E",
+          "#A8A4A0",
+          "#CCC8C4",
+          "#F2EEE9"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Mực nhạt",
+        "canonical": "#5E574D",
+        "tonalRamp": [
+          "#0F0A04",
+          "#2A241B",
+          "#484137",
+          "#676056",
+          "#898176",
+          "#ACA499",
+          "#D0C8BC",
+          "#F6EDE1"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Đường kẻ",
+        "canonical": "#E6DFD8",
+        "tonalRamp": [
+          "#0F0A06",
+          "#29241F",
+          "#46413B",
+          "#66605A",
+          "#87817B",
+          "#AAA49D",
+          "#CFC8C1",
+          "#F4EDE6"
+        ]
+      },
+      "input-edge": {
+        "role": "neutral",
+        "displayName": "Viền ô nhập",
+        "canonical": "#968C7F",
+        "tonalRamp": [
+          "#100A02",
+          "#2B2418",
+          "#484134",
+          "#686053",
+          "#898173",
+          "#ACA495",
+          "#D1C8B9",
+          "#F7EDDE"
+        ]
+      },
+      "leaf": {
+        "role": "tertiary",
+        "displayName": "Lá chuối",
+        "canonical": "#4F6F4A",
+        "tonalRamp": [
+          "#011000",
+          "#0F2D0B",
+          "#2C4B28",
+          "#4B6B46",
+          "#6C8D66",
+          "#8EB088",
+          "#B1D5AB",
+          "#D6FBD0"
+        ]
+      },
+      "brick": {
+        "role": "tertiary",
+        "displayName": "Gạch",
+        "canonical": "#A8352A",
+        "tonalRamp": [
+          "#1F0000",
+          "#4B0503",
+          "#800403",
+          "#A63329",
+          "#CE584A",
+          "#F67C6C",
+          "#FCB5A9",
+          "#FFE9E5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Khẩu hiệu nghiêng trên khối thương hiệu desktop."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Lời chào đầu màn."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Tiêu đề bước trong sheet đăng nhập."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Chữ \"Mâm\" cạnh logo; 22px trong app, 30px điện thoại, 32px desktop."
+      },
+      "tagline": {
+        "displayName": "Tagline",
+        "purpose": "Khẩu hiệu nghiêng trên khối thương hiệu điện thoại."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Chữ trong ô nhập và nút lớn."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Đoạn chữ phụ, nút dạng chữ, thông báo trong thẻ."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nhãn ô nhập."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Ô mã OTP; mọi con số dùng tabular."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet-mobile",
+        "value": "0 -10px 30px -18px rgba(40,14,4,0.6)",
+        "purpose": "Mép trên sheet ngà đè lên khối đất nung trên điện thoại."
+      },
+      {
+        "name": "sheet-desktop",
+        "value": "0 24px 48px -24px rgba(40,14,4,0.7)",
+        "purpose": "Sheet đăng nhập nổi trên desktop."
+      },
+      {
+        "name": "illustration-drop",
+        "value": "drop-shadow(0 12px 18px rgba(40,14,4,0.45))",
+        "purpose": "Hình mâm cơm trên khối đất nung (filter, không phải box-shadow)."
+      },
+      {
+        "name": "focus-ring",
+        "value": "0 0 0 3px color-mix(in oklch, #B5552F 50%, transparent)",
+        "purpose": "Vòng focus của mọi control, kèm viền đất nung."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Khối thương hiệu thu/giãn chiều cao giữa các bước đăng nhập (500ms, chỉ motion-safe)."
+      },
+      {
+        "name": "press",
+        "value": "translateY(1px)",
+        "purpose": "Nút nhấn xuống."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Nút chính đặc màu mực, cao 50px; nút gửi form.",
+      "html": "<button class=\"ds-btn-primary\">Tiếp tục</button>",
+      "css": ".ds-btn-primary { height: 50px; padding: 0 16px; border: 1px solid transparent; border-radius: 8px; background: var(--primary, #1F1C19); color: var(--primary-foreground, #FAF8F3); font-family: var(--font-sans), \"Be Vietnam Pro\", system-ui, sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: all .15s; } .ds-btn-primary:hover { background: color-mix(in oklch, var(--primary, #1F1C19) 80%, transparent); } .ds-btn-primary:focus-visible { outline: none; border-color: var(--ring, #B5552F); box-shadow: 0 0 0 3px color-mix(in oklch, var(--ring, #B5552F) 50%, transparent); } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Nút phụ nền ngà viền đường kẻ, cao 50px.",
+      "html": "<button class=\"ds-btn-outline\">Đăng xuất</button>",
+      "css": ".ds-btn-outline { height: 50px; padding: 0 16px; border: 1px solid var(--border, #E6DFD8); border-radius: 8px; background: var(--background, #FAF8F3); color: var(--foreground, #1F1C19); font-family: var(--font-sans), \"Be Vietnam Pro\", system-ui, sans-serif; font-size: 16px; font-weight: 500; cursor: pointer; transition: all .15s; } .ds-btn-outline:hover { background: var(--muted, #F0EBE2); } .ds-btn-outline:focus-visible { outline: none; border-color: var(--ring, #B5552F); box-shadow: 0 0 0 3px color-mix(in oklch, var(--ring, #B5552F) 50%, transparent); } .ds-btn-outline:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Link Button",
+      "kind": "button",
+      "refersTo": "button-link",
+      "description": "Nút dạng chữ đất nung sẫm, vùng chạm 44px.",
+      "html": "<button class=\"ds-btn-link\">Đăng nhập bằng mật khẩu</button>",
+      "css": ".ds-btn-link { height: 44px; padding: 0 6px; border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--link, #9E4526); font-family: var(--font-sans), \"Be Vietnam Pro\", system-ui, sans-serif; font-size: 15px; font-weight: 600; text-underline-offset: 4px; cursor: pointer; } .ds-btn-link:hover { text-decoration: underline; } .ds-btn-link:focus-visible { outline: none; border-color: var(--ring, #B5552F); box-shadow: 0 0 0 3px color-mix(in oklch, var(--ring, #B5552F) 50%, transparent); }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Ô nhập trắng cao 50px, nhãn 14px phía trên, mô tả mực nhạt phía dưới.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field-label\" for=\"ds-email\">Email</label><input class=\"ds-input\" id=\"ds-email\" type=\"email\" placeholder=\"ban@gmail.com\"><p class=\"ds-field-desc\">Mâm sẽ gửi mã xác nhận vào email này.</p></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 8px; font-family: var(--font-sans), \"Be Vietnam Pro\", system-ui, sans-serif; color: var(--foreground, #1F1C19); } .ds-field-label { font-size: 14px; font-weight: 500; line-height: 1; } .ds-input { height: 50px; padding: 0 14px; border: 1px solid var(--input, #968C7F); border-radius: 8px; background: var(--popover, #FFFFFF); color: inherit; font: inherit; font-size: 16px; caret-color: var(--brand, #B5552F); outline: none; transition: border-color .15s, box-shadow .15s; } .ds-input::placeholder { color: var(--muted-foreground, #5E574D); } .ds-input:focus-visible { border-color: var(--ring, #B5552F); box-shadow: 0 0 0 3px color-mix(in oklch, var(--ring, #B5552F) 50%, transparent); } .ds-input[aria-invalid=true] { border-color: var(--destructive, #A8352A); box-shadow: 0 0 0 3px color-mix(in oklch, var(--destructive, #A8352A) 20%, transparent); } .ds-field-desc { margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted-foreground, #5E574D); }"
+    },
+    {
+      "name": "OTP Code",
+      "kind": "input",
+      "refersTo": "otp-slot",
+      "description": "Sáu ô mã rời, cao 60px, số 26px tabular; ô đang nhập có vòng đất nung.",
+      "html": "<div class=\"ds-otp\"><span class=\"ds-otp-slot\">4</span><span class=\"ds-otp-slot\">8</span><span class=\"ds-otp-slot ds-otp-active\">1</span><span class=\"ds-otp-slot\"></span><span class=\"ds-otp-slot\"></span><span class=\"ds-otp-slot\"></span></div>",
+      "css": ".ds-otp { display: flex; gap: 8px; width: 100%; max-width: 360px; } .ds-otp-slot { flex: 1; height: 60px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--input, #968C7F); border-radius: 8px; background: var(--popover, #FFFFFF); color: var(--foreground, #1F1C19); font-family: var(--font-sans), \"Be Vietnam Pro\", system-ui, sans-serif; font-size: 26px; font-weight: 600; font-variant-numeric: tabular-nums; } .ds-otp-active { border: 2px solid var(--foreground, #1F1C19); }"
+    },
+    {
+      "name": "Flat Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Thẻ kem phẳng, không bóng không viền, bo 11.2px.",
+      "html": "<div class=\"ds-card\"><p class=\"ds-card-muted\">Đang đăng nhập</p><p class=\"ds-card-strong\">ban@gmail.com</p><p class=\"ds-card-ok\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/></svg>Máy chủ đã xác nhận</p></div>",
+      "css": ".ds-card { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: 11.2px; background: var(--card, #F0EBE2); color: var(--card-foreground, #1F1C19); font-family: var(--font-sans), \"Be Vietnam Pro\", system-ui, sans-serif; font-size: 14px; max-width: 400px; } .ds-card p { margin: 0; } .ds-card-muted { color: var(--muted-foreground, #5E574D); } .ds-card-strong { font-size: 18px; font-weight: 600; } .ds-card-ok { margin-top: 6px !important; display: flex; align-items: center; gap: 6px; font-weight: 500; color: var(--success, #4F6F4A); }"
+    },
+    {
+      "name": "Brand Panel with Sheet",
+      "kind": "custom",
+      "refersTo": "brand-panel",
+      "description": "Khối đất nung mang wordmark và khẩu hiệu nghiêng; sheet ngà nổi lên bằng bóng nâu đất.",
+      "html": "<div class=\"ds-auth\"><div class=\"ds-brand\"><span class=\"ds-wordmark\">Mâm</span><p class=\"ds-tagline\">Hôm nay ăn gì,<br>để Mâm lo.</p></div><div class=\"ds-sheet\"><h1 class=\"ds-title\">Kiểm tra email</h1><p class=\"ds-sheet-body\">Mã xác nhận đã gửi tới ban@gmail.com</p></div></div>",
+      "css": ".ds-auth { width: 360px; background: var(--brand, #B5552F); border-radius: 12px; overflow: hidden; } .ds-brand { padding: 32px 20px 28px; color: var(--brand-foreground, #FAF8F3); } .ds-wordmark { font-family: var(--font-serif), \"Source Serif 4\", Georgia, serif; font-size: 30px; letter-spacing: -0.5px; } .ds-tagline { margin: 14px 0 0; font-family: var(--font-serif), \"Source Serif 4\", Georgia, serif; font-style: italic; font-size: 17px; line-height: 1.4; } .ds-sheet { margin-top: -10px; padding: 28px 20px 40px; border-radius: 24px 24px 0 0; background: var(--background, #FAF8F3); color: var(--foreground, #1F1C19); box-shadow: 0 -10px 30px -18px rgba(40,14,4,0.6); } .ds-title { margin: 0; font-family: var(--font-serif), \"Source Serif 4\", Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.25; letter-spacing: -0.4px; } .ds-sheet-body { margin: 8px 0 0; font-family: var(--font-sans), \"Be Vietnam Pro\", system-ui, sans-serif; font-size: 15px; line-height: 1.5; color: var(--muted-foreground, #5E574D); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Mâm cơm nhà",
+    "overview": "Mâm là một căn bếp sáng, yên và ấm: nền ngà, thẻ kem phẳng, chữ mực, một màu đất nung làm dấu hiệu thương hiệu. Tông màu lấy cảm giác của claude.ai (cam kết thương hiệu trong PRODUCT.md) nhưng không mượn bất kỳ tài sản nào của Claude. Chiều sâu đến từ chênh lệch tông giữa ngà và kem, không đến từ bóng đổ.\n\nHai giọng chữ chia việc rõ: chữ có chân Source Serif 4 cho tiêu đề, tên thương hiệu và khẩu hiệu; chữ không chân Be Vietnam Pro cho mọi thứ người dùng thao tác và mọi con số. Control lớn (cao 50px) vì app dùng một tay, trong bếp, ngoài chợ.\n\nHệ thống này được ghi từ code đã ship ở task 0.7a (màn đăng nhập và màn chào tạm). Màn \"Hôm nay\" bản F đã duyệt dưới dạng mock nhưng chưa build; các quy tắc của nó chỉ được ghi ở đây khi đã có trong token. Phần còn lại nằm trong danh sách khoảng trống bên dưới. Chế độ tối chưa quyết; khối `.dark` trong `globals.css` là mặc định của shadcn, không thuộc hệ thống.",
+    "keyCharacteristics": [
+      "Nền ngà, thẻ kem phẳng, chữ mực; không bóng trên bề mặt nằm yên.",
+      "Đất nung là tín hiệu: phần thương hiệu ở màn vào, viền focus, vùng chọn chữ, con trỏ nhập, ô logo.",
+      "Nút chính đặc màu mực.",
+      "Tiêu đề chữ có chân 400, khít chữ âm; giao diện và số chữ không chân, số tabular.",
+      "Control chính cao 50px, bo 8px; thẻ bo 11.2px."
+    ],
+    "rules": [
+      {
+        "name": "The Ink Action Rule",
+        "body": "Nút chính đặc màu mực với chữ ngà. Đất nung không làm nền nút.",
+        "section": "colors"
+      },
+      {
+        "name": "The Clay Signal Rule",
+        "body": "Đất nung là dấu hiệu thương hiệu và tiêu điểm: khối thương hiệu ở màn vào, logo, focus, vùng chọn, con trỏ. Trong màn thao tác nó không làm nền thẻ hay nút.",
+        "section": "colors"
+      },
+      {
+        "name": "The Deeper Clay Rule",
+        "body": "Chữ màu đất trên nền sáng dùng đất nung sẫm; đất nung gốc dành cho mảng màu và tín hiệu, không dùng cho chữ nhỏ.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Chữ có chân chỉ cho tiêu đề, wordmark và khẩu hiệu, luôn đậm 400 với chữ khít âm. Nhãn, nút, chữ thân và mọi con số dùng chữ không chân.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Number Rule",
+        "body": "Số đổi giá trị tại chỗ (mã, đồng hồ đếm, sau này là tiền và số lượng) dùng số tabular để không nhảy chữ.",
+        "section": "typography"
+      },
+      {
+        "name": "The Wet Hand Rule",
+        "body": "Control chính cao 50px; nút dạng chữ và nút quay lại có vùng chạm tối thiểu 44px. Không có control chạm nào nhỏ hơn 44px trên điện thoại, trừ nút icon trong ô nhập.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Card Rule",
+        "body": "Thẻ kem không bóng, không viền, không vòng. Muốn tách lớp thì đổi tông nền.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Float-Only Shadow Rule",
+        "body": "Bóng chỉ dành cho lớp nổi trên lớp khác (sheet, minh hoạ); bóng mang sắc ấm (nâu đất rgba(40,14,4,…) trên khối đất nung), không dùng đen trung tính.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do dùng nút chính nền mực chữ ngà, cao 50px, bo 8px.",
+      "Do đặt ô nhập trên nền trắng với viền ô nhập, để tách khỏi nền ngà.",
+      "Do dùng viền và vòng focus 3px đất nung 50% cho mọi control.",
+      "Do dùng đất nung sẫm cho chữ liên kết; giữ đất nung gốc cho mảng màu, logo, focus, vùng chọn, con trỏ.",
+      "Do giữ tiêu đề Source Serif 4 đậm 400 khít chữ âm, mọi con số Be Vietnam Pro tabular.",
+      "Do chỉ đổ bóng cho lớp nổi, với sắc ấm (nâu đất rgba(40,14,4,…) trên khối đất nung).",
+      "Do chỉ chạy chuyển động khi người dùng không tắt chuyển động (`motion-safe`)."
+    ],
+    "donts": [
+      "Don't đổ bóng hay thêm viền, vòng cho thẻ kem.",
+      "Don't dùng đất nung làm nền nút hay nền thẻ trong màn thao tác.",
+      "Don't dùng chữ có chân cho nhãn, nút hoặc con số.",
+      "Don't làm control chạm nhỏ hơn 44px trên điện thoại (ngoại lệ duy nhất: nút icon nằm trong ô nhập).",
+      "Don't vẽ đũa cắm đứng trong bát ở logo hay minh hoạ.",
+      "Don't coi khối `.dark` hiện có là chế độ tối của Mâm; chế độ tối chưa được quyết."
+    ]
+  }
+}

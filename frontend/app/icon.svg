@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Mâm">
+  <rect width="100" height="100" rx="22" fill="#B5552F"/>
+  <path d="M31.5 39.35L51.25 12.17L53.75 13.83L36.5 42.65Z" fill="#1F1C19"/>
+  <path d="M68.5 39.35L48.75 12.17L46.25 13.83L63.5 42.65Z" fill="#1F1C19"/>
+  <circle cx="34" cy="41" r="3" fill="#1F1C19"/>
+  <circle cx="66" cy="41" r="3" fill="#1F1C19"/>
+  <circle cx="50" cy="9.8" r="5" fill="#F2C27A"/>
+  <path d="M20 52H80A30 25 0 0 1 20 52Z" fill="#FAF8F3"/>
+  <path d="M40 75h20v5a2 2 0 0 1-2 2H42a2 2 0 0 1-2-2z" fill="#FAF8F3"/>
+</svg>

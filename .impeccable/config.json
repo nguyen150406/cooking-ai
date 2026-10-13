@@ -11,6 +11,22 @@
         ],
         "createdAt": "2026-10-13T08:32:08.183Z",
         "reason": "user pinned a warm Claude-like tone in chat 2026-10-13; recorded in PRODUCT.md Brand Commitments"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/s*.html"
+        ],
+        "createdAt": "2026-10-13T16:21:27.064Z"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/index.html"
+        ],
+        "createdAt": "2026-10-13T16:21:27.088Z"
       }
     ]
   }
