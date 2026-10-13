@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: cooking
+      POSTGRES_PASSWORD: cooking # local dev only; production DB is Supabase
+      POSTGRES_DB: cooking
+    ports:
+      - "127.0.0.1:5433:5432" # 5432 is taken by a native Postgres on this Mac
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/postgres-init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  pgdata:

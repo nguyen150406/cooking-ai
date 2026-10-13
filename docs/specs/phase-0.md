@@ -63,9 +63,9 @@ cooking-ai/
 - DoD: `uv run pytest -q` xanh, `uv run ruff check .` sạch, `uv run uvicorn app.main:app --reload` chạy.
 
 ### 0.5 Database local + migration
-- [ ] `docker-compose.yml` với Postgres image `pgvector/pgvector:pg16`, hai database: `cooking` (dev) và `cooking_test`.
-- [ ] SQLAlchemy 2 engine + session dependency; Alembic init; migration đầu tiên tạo bảng `users` (theo brief mục 7).
-- [ ] Test fixture dùng `cooking_test`, rollback sau mỗi test.
+- [x] `docker-compose.yml` với Postgres image `pgvector/pgvector:pg16`, hai database: `cooking` (dev) và `cooking_test`.
+- [x] SQLAlchemy 2 engine + session dependency; Alembic init; migration đầu tiên tạo bảng `users` (theo brief mục 7).
+- [x] Test fixture dùng `cooking_test`, rollback sau mỗi test.
 - DoD: `uv run alembic upgrade head` chạy trên cả hai DB; test tạo rồi đọc một user pass.
 
 ### 0.6 Auth (Supabase + JWT)
