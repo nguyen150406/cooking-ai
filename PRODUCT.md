@@ -50,15 +50,16 @@ Bốn tình huống sử dụng, đều quan trọng:
 - Chi phí ước tính khác chi phí thực tế; UI phải phân biệt rõ.
 - Thay đổi quan trọng đi qua đề xuất → xác nhận. Khi AI hiểu chưa chắc, hiện bản nháp cho người dùng sửa, không tự ghi.
 - Công thức không bị ghi đè; sửa là tạo phiên bản mới.
-- Đăng nhập bằng email + mật khẩu; Google ở task 0.7b.
+- Đăng ký tự do: đăng nhập và đăng ký là một luồng, mặc định bằng mã gửi qua email, có thể dùng mật khẩu; Google ở task 0.7b (ADR-008). Người lạ tạo được tài khoản nhưng chỉ thấy dữ liệu của household mình là thành viên.
 - Trợ lý có một lối vào chung ("Hỏi trợ lý") trên mọi màn hình, không thành tab riêng. Release 1 dùng cho nhập nhanh bằng câu tự nhiên (Phase 3); hỏi đáp với agent từ Phase 9.
-- Chưa quyết: tên chính thức của app (tạm gọi "Cooking AI"), chế độ tối.
+- Chưa quyết: chế độ tối.
 
 ## Brand Commitments
 
 - Giọng văn gọn gàng, lịch sự, trung tính: câu ngắn, rõ, không đùa, không xưng hô thân mật. Ví dụ: "Còn 2 quả trứng. Gợi ý: trứng chiên."
 - **Tông màu ấm, tham chiếu cảm giác của trang web Claude (claude.ai)** — chủ dự án chốt 2026-10-13 sau khi xem 5 hướng khác và không chọn: nền sáng ấm, điểm nhấn màu đất nung, nhiều khoảng thở, tiêu đề có chân kết hợp chữ giao diện không chân, yên tĩnh. Chỉ lấy cảm giác; không dùng logo, biểu tượng, font độc quyền hay tên của Claude/Anthropic.
-- Chưa có tên, logo hay màu thương hiệu riêng nào được chốt.
+- **Tên app: Mâm** (chốt 2026-10-13). Khẩu hiệu: "Hôm nay ăn gì, để Mâm lo." Chưa tra cứu nhãn hiệu chính thức; làm trước khi mở cho người ngoài gia đình.
+- **Logo:** đôi đũa gắp một miếng ăn phía trên bát cơm; hai chiếc đũa chụm lại thành dấu mũ của chữ "â". Icon nền đất nung, bát màu ngà, đũa màu mực, miếng ăn vàng nghệ. File gốc: `docs/brand/mam-icon.svg` (icon app), `docs/brand/mam-mark.svg` (hình trên nền sáng). Không vẽ đũa cắm đứng trong bát (hình ảnh cúng giỗ).
 
 ## Evidence on Hand
 

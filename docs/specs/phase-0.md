@@ -78,9 +78,10 @@ cooking-ai/
 ### 0.7a Frontend skeleton + đăng nhập email (ADR-005)
 - [ ] Hướng thiết kế: `impeccable init` → `PRODUCT.md`; chọn 1 trong các hướng xem trước → `DESIGN.md`.
 - [ ] `create-next-app` (TypeScript, Tailwind, App Router) trong `frontend/`; `shadcn/ui` init theo `DESIGN.md`.
-- [ ] Supabase auth (`@supabase/ssr`); trang `/auth` đăng nhập email; trang `/` gọi `GET /me` từ server component với bearer token và hiển thị email; chưa đăng nhập → chuyển về `/auth`.
+- [x] Chủ dự án cấu hình SMTP Gmail + mẫu thư tiếng Việt có mã trên Supabase (ADR-008).
+- [ ] Supabase auth (`@supabase/ssr`); trang `/auth`: đăng nhập/đăng ký bằng mã email (mặc định) hoặc mật khẩu, theo hình mẫu đã duyệt; trang `/` gọi `GET /me` từ server component với bearer token và hiển thị email; chưa đăng nhập → chuyển về `/auth`.
 - [ ] Nút đăng xuất.
-- DoD: chạy local, đăng nhập email, thấy email do backend trả về; `npm run lint` và `npx tsc --noEmit` sạch.
+- DoD: chạy local, đăng nhập bằng mã email và bằng mật khẩu, thấy email do backend trả về; một email không phải của chủ dự án cũng nhận được mã; `npm run lint` và `npx tsc --noEmit` sạch.
 
 ### 0.7b Đăng nhập Google
 - [ ] Bật Google provider trong Supabase (tạo OAuth client trên Google Cloud) — dời từ 0.6.
