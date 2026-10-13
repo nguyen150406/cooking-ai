@@ -11,8 +11,9 @@ os.environ["DATABASE_URL"] = os.environ.get(
     "TEST_DATABASE_URL",
     "postgresql+psycopg://cooking:cooking@127.0.0.1:5433/cooking_test",
 )
+os.environ["SUPABASE_URL"] = "https://test-project.supabase.co"
 
-from app.core.db import engine  # must import after DATABASE_URL is set
+from app.core.db import engine  # must import after env vars are set
 
 
 @pytest.fixture(scope="session")

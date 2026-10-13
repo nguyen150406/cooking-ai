@@ -69,16 +69,17 @@ cooking-ai/
 - DoD: `uv run alembic upgrade head` chạy trên cả hai DB; test tạo rồi đọc một user pass.
 
 ### 0.6 Auth (Supabase + JWT)
-- [ ] Tạo Supabase project; bật Email và Google provider.
-- [ ] Backend `get_current_user` dependency: verify JWT (JWKS của project, hoặc JWT secret nếu project dùng HS256), lần đầu thấy `sub` mới thì upsert vào `users`.
-- [ ] `GET /me` trả user hiện tại; không token hoặc token sai → 401.
-- [ ] Test: token giả ký bằng key test (fixture), token hết hạn → 401.
+- [x] Tạo Supabase project; bật Email provider (Google dời sang 0.7, ADR-004).
+- [x] Backend `get_current_user` dependency: verify JWT (JWKS của project, hoặc JWT secret nếu project dùng HS256), lần đầu thấy `sub` mới thì upsert vào `users`.
+- [x] `GET /me` trả user hiện tại; không token hoặc token sai → 401.
+- [x] Test: token giả ký bằng key test (fixture), token hết hạn → 401.
 - DoD: `curl -H "Authorization: Bearer <token thật từ Supabase>" localhost:8000/me` trả email của bạn.
 
 ### 0.7 Frontend skeleton + login
 - [ ] `create-next-app` (TypeScript, Tailwind, App Router) trong `frontend/`; `shadcn/ui` init.
 - [ ] Supabase auth client; trang `/auth` đăng nhập Google + email; sau đăng nhập gọi `GET /me` của backend với bearer token và hiển thị email.
 - [ ] Nút đăng xuất.
+- [ ] Bật Google provider trong Supabase (tạo OAuth client trên Google Cloud) — dời từ 0.6.
 - DoD: chạy local, đăng nhập Google, thấy email do backend trả về.
 
 ### 0.8 CI

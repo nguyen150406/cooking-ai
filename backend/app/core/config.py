@@ -6,6 +6,7 @@ class Settings(BaseSettings):
 
     app_env: str = "local"
     database_url: str
+    supabase_url: str
 
 
 settings = Settings()
