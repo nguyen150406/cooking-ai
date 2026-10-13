@@ -19,6 +19,7 @@ Chủ dự án vừa học vừa làm. Mục tiêu học: AI backend bằng Pyth
   Bỏ qua bước này chỉ khi chủ dự án nói rõ "làm luôn".
 - **Giải thích khi được hỏi, bằng tiếng Việt**, ngắn, có ví dụ. Nếu chủ dự án duyệt plan mà chưa hiểu, nhắc lại điểm cần hiểu.
 - **Trước khi báo xong:** chạy test + lint (lệnh bên dưới). Báo kết quả nguyên văn, kể cả fail. Không nói "xong" khi test đỏ.
+- **Giao diện:** đọc `PRODUCT.md` + `DESIGN.md` trước khi viết UI. Task có UI → skill `impeccable` (`shape`) cho chủ dự án duyệt hình mẫu trước khi code; dùng skill `shadcn` khi đụng component. Migration DB vẫn dùng Alembic, bỏ qua workflow migration của skill `supabase` (ADR-005).
 - **Không sửa file ngoài scope task.** Không thêm dependency khi chưa đồng ý. Không tạo abstraction cho nhu cầu chưa có.
 - **Cuối task:** tick checkbox trong spec của phase; cập nhật cột trạng thái trong `ROADMAP.md` khi đóng phase.
 

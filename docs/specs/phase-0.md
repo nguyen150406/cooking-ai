@@ -75,11 +75,16 @@ cooking-ai/
 - [x] Test: token giả ký bằng key test (fixture), token hết hạn → 401.
 - DoD: `curl -H "Authorization: Bearer <token thật từ Supabase>" localhost:8000/me` trả email của bạn.
 
-### 0.7 Frontend skeleton + login
-- [ ] `create-next-app` (TypeScript, Tailwind, App Router) trong `frontend/`; `shadcn/ui` init.
-- [ ] Supabase auth client; trang `/auth` đăng nhập Google + email; sau đăng nhập gọi `GET /me` của backend với bearer token và hiển thị email.
+### 0.7a Frontend skeleton + đăng nhập email (ADR-005)
+- [ ] Hướng thiết kế: `impeccable init` → `PRODUCT.md`; chọn 1 trong các hướng xem trước → `DESIGN.md`.
+- [ ] `create-next-app` (TypeScript, Tailwind, App Router) trong `frontend/`; `shadcn/ui` init theo `DESIGN.md`.
+- [ ] Supabase auth (`@supabase/ssr`); trang `/auth` đăng nhập email; trang `/` gọi `GET /me` từ server component với bearer token và hiển thị email; chưa đăng nhập → chuyển về `/auth`.
 - [ ] Nút đăng xuất.
+- DoD: chạy local, đăng nhập email, thấy email do backend trả về; `npm run lint` và `npx tsc --noEmit` sạch.
+
+### 0.7b Đăng nhập Google
 - [ ] Bật Google provider trong Supabase (tạo OAuth client trên Google Cloud) — dời từ 0.6.
+- [ ] Nút "Đăng nhập bằng Google" ở `/auth`.
 - DoD: chạy local, đăng nhập Google, thấy email do backend trả về.
 
 ### 0.8 CI
