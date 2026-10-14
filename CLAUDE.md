@@ -48,6 +48,6 @@ Chủ dự án vừa học vừa làm. Mục tiêu học: AI backend bằng Pyth
 cd backend && uv run pytest -q
 cd backend && uv run ruff check . && uv run ruff format --check .
 cd backend && uv run alembic upgrade head
-cd frontend && npm run lint && npx tsc --noEmit
+cd frontend && npm run lint && npx next typegen && npx tsc --noEmit
 docker compose up -d postgres
 ```

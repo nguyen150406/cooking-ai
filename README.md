@@ -1,5 +1,7 @@
 # Cooking AI
 
+[![CI](https://github.com/nguyen150406/cooking-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/nguyen150406/cooking-ai/actions/workflows/ci.yml)
+
 Trợ lý nấu ăn cho gia đình: quản lý pantry, lên thực đơn theo ngân sách, đi chợ, nấu và học từ phản hồi.
 
 - Người dùng đầu tiên: gia đình của chủ dự án.
