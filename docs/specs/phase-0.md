@@ -4,7 +4,7 @@ Trạng thái: 🟨 đang làm · Ước tính: 2 tuần (~40 giờ), trong đó
 
 ## Mục tiêu
 
-Có một repo chạy được end-to-end ở mức tối thiểu: đăng nhập Google trên URL thật → frontend gọi backend đã deploy với bearer token → backend verify JWT, tạo user trong Postgres, trả về email. CI xanh. Bạn giải thích được đường đi của một request.
+Có một repo chạy được end-to-end ở mức tối thiểu: đăng nhập (mã email hoặc mật khẩu) trên URL thật → frontend gọi backend đã deploy với bearer token → backend verify JWT, tạo user trong Postgres, trả về email. CI xanh. Bạn giải thích được đường đi của một request.
 
 ## Bạn học được
 
@@ -83,13 +83,14 @@ cooking-ai/
 - [x] Nút đăng xuất.
 - DoD: chạy local, đăng nhập bằng mã email và bằng mật khẩu, thấy email do backend trả về; một email không phải của chủ dự án cũng nhận được mã; `npm run lint` và `npx tsc --noEmit` sạch.
 
-### 0.7b Đăng nhập Google
+### 0.7b Đăng nhập Google — tạm hoãn
+Chủ dự án hoãn ngày 2026-10-13; Phase 0 đóng mà không cần task này. Làm lại khi gia đình cần.
 - [ ] Bật Google provider trong Supabase (tạo OAuth client trên Google Cloud) — dời từ 0.6.
 - [ ] Nút "Đăng nhập bằng Google" ở `/auth`.
 - DoD: chạy local, đăng nhập Google, thấy email do backend trả về.
 
 ### 0.8 CI
-- [ ] GitHub Actions: job backend (service Postgres, `ruff`, `pytest`), job frontend (`npm run lint`, `tsc --noEmit`). Chạy mỗi push và PR.
+- [x] GitHub Actions: job backend (service Postgres, `ruff`, `pytest`), job frontend (`npm run lint`, `tsc --noEmit`). Chạy mỗi push và PR.
 - DoD: badge xanh trên commit mới nhất.
 
 ### 0.9 Deploy

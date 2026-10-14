@@ -50,7 +50,7 @@ Bốn tình huống sử dụng, đều quan trọng:
 - Chi phí ước tính khác chi phí thực tế; UI phải phân biệt rõ.
 - Thay đổi quan trọng đi qua đề xuất → xác nhận. Khi AI hiểu chưa chắc, hiện bản nháp cho người dùng sửa, không tự ghi.
 - Công thức không bị ghi đè; sửa là tạo phiên bản mới.
-- Đăng ký tự do: đăng nhập và đăng ký là một luồng, mặc định bằng mã gửi qua email, có thể dùng mật khẩu; Google ở task 0.7b (ADR-008). Người lạ tạo được tài khoản nhưng chỉ thấy dữ liệu của household mình là thành viên.
+- Đăng ký tự do: đăng nhập và đăng ký là một luồng, mặc định bằng mã gửi qua email, có thể dùng mật khẩu (ADR-008); đăng nhập Google tạm hoãn (task 0.7b). Người lạ tạo được tài khoản nhưng chỉ thấy dữ liệu của household mình là thành viên.
 - Trợ lý có một lối vào chung ("Hỏi trợ lý") trên mọi màn hình, không thành tab riêng. Release 1 dùng cho nhập nhanh bằng câu tự nhiên (Phase 3); hỏi đáp với agent từ Phase 9.
 - Chưa quyết: chế độ tối.
 
