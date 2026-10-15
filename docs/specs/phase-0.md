@@ -93,11 +93,15 @@ Chủ dự án hoãn ngày 2026-10-13; Phase 0 đóng mà không cần task này
 - [x] GitHub Actions: job backend (service Postgres, `ruff`, `pytest`), job frontend (`npm run lint`, `tsc --noEmit`). Chạy mỗi push và PR.
 - DoD: badge xanh trên commit mới nhất.
 
-### 0.9 Deploy
-- [ ] Supabase: dùng DB của project làm production; bật extension `vector`; chạy `alembic upgrade head` tới đó.
-- [ ] Railway (hoặc Render): deploy `backend/`, env vars, lệnh release chạy migration.
-- [ ] Vercel: deploy `frontend/`, env public cho Supabase và URL backend.
-- [ ] CORS backend chỉ cho origin của Vercel và localhost.
+### 0.9a Deploy backend + database (ADR-010)
+- [ ] Supabase: tắt Data API; bật extension `vector`; lấy chuỗi Session pooler.
+- [ ] CORS theo `CORS_ORIGINS`; `DATABASE_URL` dạng `postgresql://` của Supabase tự đổi sang psycopg; test.
+- [ ] Render (free, Blueprint `render.yaml`): build `uv sync`, migrate lúc khởi động, health check `/health`, chỉ deploy khi CI xanh.
+- DoD: URL Render `/health` trả `ok`; bảng `users` có trên Supabase; `/rest/v1/users` không đọc được.
+
+### 0.9b Deploy frontend
+- [ ] Vercel: deploy `frontend/`, env public cho Supabase và `API_URL` trỏ tới Render.
+- [ ] Thêm origin Vercel vào `CORS_ORIGINS` trên Render.
 - DoD: đăng nhập trên URL Vercel thật → `/me` của backend thật trả email. Ghi URL vào README.
 
 ### 0.10 Tài liệu

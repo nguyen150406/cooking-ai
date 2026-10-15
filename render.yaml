@@ -1,0 +1,24 @@
+# Render Blueprint for the backend (ADR-010). Secrets are typed in the
+# Render dashboard (sync: false), never written here.
+services:
+  - type: web
+    name: mam-api
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: uv sync --locked --no-dev
+    # Free instances may not run a pre-deploy step, so migrate on start;
+    # it is a no-op when the schema is already current.
+    startCommand: uv run --no-sync alembic upgrade head && uv run --no-sync uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: UV_VERSION
+        value: 0.12.10
+      - key: APP_ENV
+        value: production
+      - key: SUPABASE_URL
+        value: https://sfaziylexegofwmxwdyg.supabase.co
+      - key: DATABASE_URL
+        sync: false
