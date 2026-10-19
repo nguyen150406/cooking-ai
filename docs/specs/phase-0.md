@@ -100,8 +100,8 @@ Chủ dự án hoãn ngày 2026-10-13; Phase 0 đóng mà không cần task này
 - DoD: URL Render `/health` trả `ok`; bảng `users` có trên Supabase; `/rest/v1/users` không đọc được.
 
 ### 0.9b Deploy frontend
-- [ ] Vercel: deploy `frontend/`, env public cho Supabase và `API_URL` trỏ tới Render.
-- [ ] Thêm origin Vercel vào `CORS_ORIGINS` trên Render.
+- [x] Vercel: deploy `frontend/`, env public cho Supabase và `API_URL` trỏ tới Render.
+- [x] Thêm origin Vercel vào `CORS_ORIGINS` trên Render.
 - DoD: đăng nhập trên URL Vercel thật → `/me` của backend thật trả email. Ghi URL vào README.
 
 ### 0.10 Tài liệu
