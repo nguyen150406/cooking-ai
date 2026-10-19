@@ -17,7 +17,7 @@ a{color:#9E4526}a:hover{color:#7E361D}
 <div style="width: 390px; height: 844px; position: relative; overflow: hidden; box-sizing: border-box; background: #FAF8F3; color: #1F1C19; font-family: {{sansStack}}; font-variant-numeric: tabular-nums">
   <header style="padding: 48px 20px 0">
     <div style="display: flex; justify-content: space-between; align-items: center">
-      <a href="#" aria-label="Nhà Nguyễn, 4 thành viên" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-size: 15px; color: #5E574D">
+      <a href="#" aria-label="Nhà Nguyễn, 4 thành viên. Đổi nhà hoặc quản lý thành viên" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-size: 15px; color: #5E574D">
         <sc-if value="{{showPeople}}" hint-placeholder-val="{{ true }}">
           <span aria-hidden="true" style="display: inline-flex">
             <span style="width: 28px; height: 28px; border-radius: 50%; border: 2px solid #FAF8F3; background: #EDE7DC; color: #4A443C; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center">B</span>
@@ -26,9 +26,9 @@ a{color:#9E4526}a:hover{color:#7E361D}
             <span style="width: 28px; height: 28px; margin-left: -8px; border-radius: 50%; border: 2px solid #FAF8F3; background: #EDE7DC; color: #4A443C; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center">K</span>
           </span>
         </sc-if>
-        Nhà Nguyễn</a>
+        Nhà Nguyễn<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: -4px"><path d="M6 9l6 6 6-6"></path></svg></a>
       <a href="#" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border: 1px solid #D6CDBE; border-radius: 999px; text-decoration: none; font-size: 14px; font-weight: 600; color: #2B2722">
-        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8.5 9.5h7M8.5 12.5h4"></path></svg>Hỏi trợ lý</a>
+        <sc-if value="{{logoAssist}}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 26 26" stroke-linecap="round"><path d="M8.2 12.9L13.75 4.5M17.8 12.9L12.25 4.5" fill="none" stroke="#1F1C19" stroke-width="2.2"></path><circle cx="13" cy="3.6" r="1.9" fill="#D98A3D"></circle><path d="M4 16.2h18a9 7.5 0 0 1-18 0z" fill="#B5552F"></path><path d="M10 23.1h6v1.5a.6.6 0 0 1-.6.6h-4.8a.6.6 0 0 1-.6-.6z" fill="#B5552F"></path></svg></sc-if><sc-if value="{{plainAssist}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8.5 9.5h7M8.5 12.5h4"></path></svg></sc-if>Hỏi trợ lý</a>
     </div>
     <h1 style="margin: 4px 0 0; font-family: {{serifStack}}; font-weight: 400; font-size: 30px; letter-spacing: -0.5px">Thứ Ba, 13 tháng 10</h1>
   </header>
@@ -46,23 +46,23 @@ a{color:#9E4526}a:hover{color:#7E361D}
   <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 14px 20px 0">
     <a href="#" style="display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 12px; background: #F0EBE2; text-decoration: none; color: #1F1C19">
       <span style="font-size: 14px; color: #5E574D">Trưa · 11:30</span>
-      <span style="display: flex; flex-direction: column; gap: 6px; font-family: {{contentStack}}; font-size: {{contentSize}}; font-weight: {{contentWeight}}; line-height: 1.3">
-        <span style="display: flex; align-items: center; gap: 8px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 7px; background: #FAF8F3; color: #6B5E4F; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0z"></path><path d="M9 4.5c-.7.9.7 1.6 0 2.8M14 4.5c-.7.9.7 1.6 0 2.8"></path></svg></span></sc-if>Canh chua cá lóc</span>
-        <span style="display: flex; align-items: center; gap: 8px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 7px; background: #FAF8F3; color: #6B5E4F; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h14v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"></path><path d="M3.5 10h17M10 7h4"></path></svg></span></sc-if>Thịt kho trứng</span>
-        <span style="display: flex; align-items: center; gap: 8px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 7px; background: #FAF8F3; color: #6B5E4F; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 11 11 5 19 5c0 8-6 14-14 14z"></path><path d="M5 19l8-8"></path></svg></span></sc-if>Rau muống xào</span>
+      <span style="display: flex; flex-direction: column; gap: 6px; font-family: {{contentStack}}; font-size: {{contentSize}}; font-weight: {{contentWeight}}; line-height: 1.25; letter-spacing: -0.1px">
+        <span style="display: flex; align-items: center; gap: 6px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; display: flex; color: #6B5E4F"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0z"></path><path d="M9 4.5c-.7.9.7 1.6 0 2.8M14 4.5c-.7.9.7 1.6 0 2.8"></path></svg></span></sc-if>Canh chua cá lóc</span>
+        <span style="display: flex; align-items: center; gap: 6px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; display: flex; color: #6B5E4F"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h14v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"></path><path d="M3.5 10h17M10 7h4"></path></svg></span></sc-if>Thịt kho trứng</span>
+        <span style="display: flex; align-items: center; gap: 6px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; display: flex; color: #6B5E4F"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 11 11 5 19 5c0 8-6 14-14 14z"></path><path d="M5 19l8-8"></path></svg></span></sc-if>Rau muống xào</span>
       </span>
       <span style="display: inline-flex; align-items: center; gap: 6px; margin-top: auto; font-size: 14px; font-weight: 600; color: #4F6F4A"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Sẵn sàng</span>
     </a>
     <a href="#" style="display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 12px; background: #F0EBE2; text-decoration: none; color: #1F1C19">
       <span style="font-size: 14px; color: #5E574D">Tối · 18:30</span>
-      <span style="display: flex; flex-direction: column; gap: 6px; font-family: {{contentStack}}; font-size: {{contentSize}}; font-weight: {{contentWeight}}; line-height: 1.3">
-        <span style="display: flex; align-items: center; gap: 8px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 7px; background: #FAF8F3; color: #6B5E4F; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7-4 7 4v8l-7 4-7-4z"></path><path d="M5 8l7 4 7-4M12 12v8"></path></svg></span></sc-if>Đậu hũ sốt cà</span>
-        <span style="display: flex; align-items: center; gap: 8px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 7px; background: #FAF8F3; color: #6B5E4F; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0z"></path><path d="M9 4.5c-.7.9.7 1.6 0 2.8M14 4.5c-.7.9.7 1.6 0 2.8"></path></svg></span></sc-if>Canh bí đỏ</span>
+      <span style="display: flex; flex-direction: column; gap: 6px; font-family: {{contentStack}}; font-size: {{contentSize}}; font-weight: {{contentWeight}}; line-height: 1.25; letter-spacing: -0.1px">
+        <span style="display: flex; align-items: center; gap: 6px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; display: flex; color: #6B5E4F"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7-4 7 4v8l-7 4-7-4z"></path><path d="M5 8l7 4 7-4M12 12v8"></path></svg></span></sc-if>Đậu hũ sốt cà</span>
+        <span style="display: flex; align-items: center; gap: 6px"><sc-if value="{{showDishArt}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="flex: none; display: flex; color: #6B5E4F"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0z"></path><path d="M9 4.5c-.7.9.7 1.6 0 2.8M14 4.5c-.7.9.7 1.6 0 2.8"></path></svg></span></sc-if>Canh bí đỏ</span>
       </span>
       <span style="display: inline-flex; align-items: center; gap: 6px; margin-top: auto; font-size: 14px; font-weight: 600; color: #A8352A"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v5.5M12 16.5v.01"></path></svg>Thiếu cà chua</span>
     </a>
   </div>
-  <h2 style="margin: 22px 20px 10px; font-family: {{serifStack}}; font-weight: 400; font-size: 22px; letter-spacing: -0.3px">Cần làm</h2>
+  <h2 style="margin: 28px 20px 10px; font-family: {{serifStack}}; font-weight: 400; font-size: 22px; letter-spacing: -0.3px">Cần làm</h2>
   <div style="margin: 0 20px; border-radius: 12px; background: #F0EBE2">
     <div style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-bottom: 1px solid #E2DACD">
       <span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #FAF8F3; color: #A8352A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11h19l-2 9.2a2 2 0 0 1-2 1.6H7.5a2 2 0 0 1-2-1.6z"></path><path d="M8 11c0-3.3 2.2-6 5-6s5 2.7 5 6"></path></svg></span>
@@ -80,18 +80,19 @@ a{color:#9E4526}a:hover{color:#7E361D}
     <div style="display: flex; align-items: center; gap: 12px; padding: 12px 14px">
       <span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #FAF8F3; color: #8A6420; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"></path></svg></span>
       <div style="flex: 1; min-width: 0">
-        <div style="font-family: {{contentStack}}; font-size: 17px; font-weight: {{contentWeight}}">Dùng đậu hũ hôm nay</div>
-        <div style="font-size: 14px; color: #5E574D; margin-top: 1px">Hết hạn hôm nay · đã có trong bữa tối</div>
+        <div style="font-family: {{contentStack}}; font-size: 17px; font-weight: {{contentWeight}}">Đậu hũ hết hạn hôm nay</div>
+        <div style="font-size: 14px; color: #5E574D; margin-top: 1px">Đã dùng cho món Đậu hũ sốt cà</div>
       </div>
+      <span style="flex: none; display: inline-flex; padding: 0 4px; color: #4F6F4A"><svg role="img" aria-label="Đã lo xong" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
     </div>
   </div>
-  <div style="margin: 14px 20px 0; padding: 16px; border-radius: 12px; background: #1F1C19; color: #FAF8F3">
+  <div style="margin: 18px 20px 0; padding: 16px; border-radius: 12px; background: #1F1C19; color: #FAF8F3">
     <div style="display: flex; justify-content: space-between; align-items: baseline">
       <h2 style="margin: 0; font-size: 14px; font-weight: 500; color: #B4AEA4">Ngân sách tuần</h2>
-      <span style="font-size: 14px; color: #B4AEA4">820.000 / 1.200.000 ₫</span>
+      <sc-if value="{{budgetLeft}}" hint-placeholder-val="{{ true }}"><span style="font-size: 14px; color: #B4AEA4">Tổng 1.200.000 ₫</span></sc-if><sc-if value="{{budgetSpent}}" hint-placeholder-val="{{ false }}"><span style="font-size: 14px; color: #B4AEA4">Đã dùng 820.000 ₫</span></sc-if>
     </div>
     <div style="margin-top: 2px; font-size: 26px; font-weight: 600">Còn 380.000 ₫</div>
-    <div style="margin-top: 10px; height: 8px; border-radius: 4px; background: #3A3631; overflow: hidden"><div style="width: 68%; height: 100%; background: #E8DFD0"></div></div>
+    <div style="margin-top: 10px; height: 8px; border-radius: 4px; background: #3A3631; overflow: hidden"><div style="width: {{barWidth}}; height: 100%; background: {{barColor}}"></div></div>
   </div>
   <sc-if value="{{added}}" hint-placeholder-val="{{ false }}">
     <div role="status" style="position: absolute; left: 16px; right: 16px; bottom: 96px; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 4px 6px 4px 16px; border-radius: 12px; background: #2B2722; color: #FAF8F3; font-size: 14px; box-shadow: 0 10px 24px -12px rgba(43,39,34,.6)">
@@ -101,7 +102,7 @@ a{color:#9E4526}a:hover{color:#7E361D}
   </sc-if>
   <nav aria-label="Điều hướng chính" style="position: absolute; left: 0; right: 0; bottom: 0; height: 84px; box-sizing: border-box; padding: 6px 4px 22px; background: #FAF8F3; border-top: 1px solid #E6DFD8; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr))">
     <a href="#" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 48px; text-decoration: none; font-size: 12px; font-weight: 600; color: {{accent}}">
-      <svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h16v5a5 5 0 0 1-5 5h-6a5 5 0 0 1-5-5z" fill="currentColor"></path><path d="M3 12h20M11 9h4M3.5 14.5H5M21 14.5h1.5"></path><path d="M10.5 3.5c-.8 1 .8 1.8 0 3M15.5 3.5c-.8 1 .8 1.8 0 3"></path></svg>Hôm nay</a>
+      <sc-if value="{{logoTab}}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="currentColor" stroke="currentColor" stroke-linecap="round"><path d="M8.2 12.9L13.75 4.5M17.8 12.9L12.25 4.5" fill="none" stroke-width="1.9"></path><circle cx="13" cy="3.6" r="1.7" stroke="none"></circle><path d="M4 16.2h18a9 7.5 0 0 1-18 0z" stroke="none"></path><path d="M10 23.1h6v1.5a.6.6 0 0 1-.6.6h-4.8a.6.6 0 0 1-.6-.6z" stroke="none"></path></svg></sc-if><sc-if value="{{plainTab}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h16v5a5 5 0 0 1-5 5h-6a5 5 0 0 1-5-5z" fill="currentColor"></path><path d="M3 12h20M11 9h4M3.5 14.5H5M21 14.5h1.5"></path><path d="M10.5 3.5c-.8 1 .8 1.8 0 3M15.5 3.5c-.8 1 .8 1.8 0 3"></path></svg></sc-if>Hôm nay</a>
     <a href="#" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 48px; text-decoration: none; font-size: 12px; color: #5E574D">
       <svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7z"></path><path d="M7 4v18M11 9h6M11 13h6M11 17h4"></path></svg>Thực đơn</a>
     <a href="#" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 48px; text-decoration: none; font-size: 12px; color: #5E574D">
@@ -113,19 +114,31 @@ a{color:#9E4526}a:hover{color:#7E361D}
   </nav>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"serifFont":{"editor":"enum","options":["Source Serif 4","Newsreader","Literata","Lora","Gelasio"],"default":"Source Serif 4","section":"Font"},"sansFont":{"editor":"enum","options":["Be Vietnam Pro","Inter"],"default":"Be Vietnam Pro","section":"Font"},"serifContent":{"editor":"boolean","default":true,"section":"Font"},"showWeek":{"editor":"boolean","default":true,"section":"Gợi ý thêm"},"showDishArt":{"editor":"boolean","default":true,"section":"Gợi ý thêm"},"showPeople":{"editor":"boolean","default":true,"section":"Gợi ý thêm"},"accent":{"editor":"color","default":"#B5552F","options":["#B5552F","#9E4526","#4F6F4A"]},"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"serifFont":{"editor":"enum","options":["Source Serif 4","Newsreader","Literata","Lora","Gelasio"],"default":"Source Serif 4","section":"Font"},"sansFont":{"editor":"enum","options":["Be Vietnam Pro","Inter"],"default":"Be Vietnam Pro","section":"Font"},"serifContent":{"editor":"boolean","default":true,"section":"Font"},"showWeek":{"editor":"boolean","default":true,"section":"Gợi ý thêm"},"showDishArt":{"editor":"boolean","default":true,"section":"Gợi ý thêm"},"showPeople":{"editor":"boolean","default":true,"section":"Gợi ý thêm"},"logo":{"editor":"enum","options":["Tab Hôm nay + nút trợ lý","Chỉ tab Hôm nay","Chỉ nút trợ lý","Không dùng"],"default":"Tab Hôm nay + nút trợ lý","section":"Logo Mâm"},"budgetBar":{"editor":"enum","options":["Cách 1: thanh là phần còn lại","Cách 2: thanh là phần đã dùng"],"default":"Cách 1: thanh là phần còn lại","section":"Ngân sách"},"accent":{"editor":"color","default":"#B5552F","options":["#B5552F","#9E4526","#4F6F4A"]},"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
   renderVals() {
     const added = !!(this.state && this.state.added);
     const serif = "'" + (this.props.serifFont ?? 'Source Serif 4') + "', Georgia, serif";
     const sans = "'" + (this.props.sansFont ?? 'Be Vietnam Pro') + "', system-ui, sans-serif";
     const serifContent = this.props.serifContent ?? true;
+    const logo = this.props.logo ?? 'Tab Hôm nay + nút trợ lý';
+    const logoTab = logo === 'Tab Hôm nay + nút trợ lý' || logo === 'Chỉ tab Hôm nay';
+    const logoAssist = logo === 'Tab Hôm nay + nút trợ lý' || logo === 'Chỉ nút trợ lý';
+    const spentBar = this.props.budgetBar === 'Cách 2: thanh là phần đã dùng';
     return {
+      budgetLeft: !spentBar,
+      budgetSpent: spentBar,
+      barWidth: spentBar ? '68%' : '32%',
+      barColor: spentBar ? '#E0A94A' : '#E8DFD0',
+      logoTab: logoTab,
+      plainTab: !logoTab,
+      logoAssist: logoAssist,
+      plainAssist: !logoAssist,
       serifStack: serif,
       sansStack: sans,
       contentStack: serifContent ? serif : sans,
       contentWeight: serifContent ? 500 : 600,
-      contentSize: serifContent ? '16px' : '14px',
+      contentSize: serifContent ? '15px' : '14px',
       accent: this.props.accent ?? '#B5552F',
       showWeek: this.props.showWeek ?? true,
       showDishArt: this.props.showDishArt ?? true,
