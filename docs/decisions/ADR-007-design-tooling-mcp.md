@@ -1,6 +1,6 @@
 # ADR-007 — Công cụ thiết kế ↔ code: Claude Design, Playwright MCP, shadcn MCP
 
-Ngày: 2026-10-13 · Trạng thái: chấp nhận
+Ngày: 2026-10-13 · Trạng thái: chấp nhận · Mục 3 về Figma MCP được thay bởi ADR-011
 
 ## Bối cảnh
 
