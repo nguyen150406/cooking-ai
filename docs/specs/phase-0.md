@@ -106,8 +106,8 @@ Chủ dự án hoãn ngày 2026-10-13; Phase 0 đóng mà không cần task này
 
 ### 0.10 Tài liệu
 - [ ] `PLAN.md` bản đầu theo brief mục 60 (≤600 dòng). Claude draft, bạn đọc hết và sửa.
-- [ ] `docs/decisions/ADR-002-*.md` cho bất kỳ quyết định nào phát sinh ở phase này (ví dụ Railway hay Render, JWKS hay secret).
-- [ ] Draft `docs/specs/phase-1.md` theo format file này.
+- [x] `docs/decisions/ADR-002-*.md` cho bất kỳ quyết định nào phát sinh ở phase này (ví dụ Railway hay Render, JWKS hay secret). Đã đủ ADR-002 → ADR-011.
+- [x] Draft `docs/specs/phase-1.md` theo format file này.
 - DoD: bạn đọc xong `PLAN.md` và không còn mục nào bạn không hiểu.
 
 ## Definition of Done của Phase 0
