@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tạo nhà v2 — bước 1</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#9E4526}a:hover{color:#7E361D}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; box-sizing: border-box; background: #B5552F; color: #1F1C19; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <header style="position: absolute; left: 20px; right: 20px; top: 52px; display: flex; justify-content: space-between; align-items: center; color: #FAF8F3">
+    <span style="display: inline-flex; align-items: center; gap: 8px">
+      <svg role="img" aria-label="Mâm" width="32" height="32" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#FAF8F3"></rect><path d="M31.5 39.35L51.25 12.17L53.75 13.83L36.5 42.65Z" fill="#1F1C19"></path><path d="M68.5 39.35L48.75 12.17L46.25 13.83L63.5 42.65Z" fill="#1F1C19"></path><circle cx="34" cy="41" r="3" fill="#1F1C19"></circle><circle cx="66" cy="41" r="3" fill="#1F1C19"></circle><circle cx="50" cy="9.8" r="5" fill="#D98A3D"></circle><path d="M20 52H80A30 25 0 0 1 20 52Z" fill="#B5552F"></path><path d="M40 75h20v5a2 2 0 0 1-2 2H42a2 2 0 0 1-2-2z" fill="#B5552F"></path></svg>
+      <span style="font-family: 'Source Serif 4', Georgia, serif; font-size: 22px; letter-spacing: -0.3px">Mâm</span>
+    </span>
+    <span aria-label="Bước 1 trên 3" style="display: inline-flex; gap: 5px"><i style="width: 22px; height: 4px; border-radius: 2px; background: #FAF8F3"></i><i style="width: 22px; height: 4px; border-radius: 2px; background: rgba(250,248,243,.35)"></i><i style="width: 22px; height: 4px; border-radius: 2px; background: rgba(250,248,243,.35)"></i></span>
+  </header>
+
+  <svg aria-hidden="true" width="120" height="120" viewBox="0 0 200 200" style="position: absolute; left: 135px; top: 115px; filter: drop-shadow(0 12px 18px rgba(40,14,4,.45))">
+    <circle cx="100" cy="100" r="94" fill="#C0643E" stroke="#DB8D67" stroke-width="6"></circle>
+    <circle cx="100" cy="100" r="84" fill="none" stroke="#B85B36" stroke-width="1.5"></circle>
+    <circle cx="100" cy="108" r="31" fill="#FAF8F3"></circle>
+    <circle cx="100" cy="108" r="24" fill="#FFFFFF"></circle>
+    <path d="M92 60c-3 4 3 6 0 10M100 56c-3 4 3 6 0 10M108 60c-3 4 3 6 0 10" fill="none" stroke="#FAF8F3" stroke-width="2.5" stroke-linecap="round" opacity=".85"></path>
+    <circle cx="52" cy="86" r="22" fill="#FAF8F3"></circle>
+    <circle cx="52" cy="86" r="16.5" fill="#8DAF73"></circle>
+    <circle cx="150" cy="88" r="21" fill="#FAF8F3"></circle>
+    <circle cx="150" cy="88" r="15.5" fill="#9E4E26"></circle>
+    <ellipse cx="146" cy="85" rx="6" ry="5" fill="#FAF2E2"></ellipse>
+    <circle cx="146" cy="85" r="2.7" fill="#E8A33C"></circle>
+  </svg>
+  <span aria-hidden="true" style="position: absolute; left: 86px; top: 152px; width: 46px; height: 46px; box-sizing: border-box; border-radius: 50%; border: 2px dashed rgba(250,248,243,.45)"></span>
+  <span aria-hidden="true" style="position: absolute; left: 111px; top: 213px; width: 46px; height: 46px; box-sizing: border-box; border-radius: 50%; border: 2px dashed rgba(250,248,243,.45)"></span>
+  <span aria-hidden="true" style="position: absolute; left: 172px; top: 238px; width: 46px; height: 46px; border-radius: 50%; background: #FAF8F3; box-shadow: 0 8px 14px -8px rgba(40,14,4,.7); display: flex; align-items: center; justify-content: center"><span style="width: 34px; height: 34px; border-radius: 50%; background: #FFFFFF; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center">M</span></span>
+  <span aria-hidden="true" style="position: absolute; left: 233px; top: 213px; width: 46px; height: 46px; box-sizing: border-box; border-radius: 50%; border: 2px dashed rgba(250,248,243,.45)"></span>
+  <span aria-hidden="true" style="position: absolute; left: 258px; top: 152px; width: 46px; height: 46px; box-sizing: border-box; border-radius: 50%; border: 2px dashed rgba(250,248,243,.45)"></span>
+
+  <main style="position: absolute; left: 0; right: 0; top: 304px; bottom: 0; box-sizing: border-box; padding: 26px 20px 0; border-radius: 24px 24px 0 0; background: #FAF8F3; box-shadow: 0 -10px 30px -18px rgba(40,14,4,.6)">
+    <h1 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-weight: 400; font-size: 28px; letter-spacing: -0.4px">Tạo nhà</h1>
+    <form style="display: flex; flex-direction: column; margin-top: 18px">
+      <label for="v-house" style="font-size: 14px; font-weight: 500">Tên nhà</label>
+      <input id="v-house" value="Nhà Nguyễn" style="height: 50px; margin-top: 8px; box-sizing: border-box; padding: 0 14px; border: 1px solid #968C7F; border-radius: 8px; background: #FFFFFF; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 16px; color: #1F1C19">
+      <label for="v-me" style="margin-top: 16px; font-size: 14px; font-weight: 500">Tên bạn</label>
+      <input id="v-me" value="Minh" placeholder="Ví dụ: Minh" style="height: 50px; margin-top: 8px; box-sizing: border-box; padding: 0 14px; border: 1px solid #968C7F; border-radius: 8px; background: #FFFFFF; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 16px; color: #1F1C19">
+    </form>
+    <div style="position: absolute; left: 20px; right: 20px; bottom: 28px; display: flex; flex-direction: column; gap: 8px">
+      <button type="submit" style="height: 50px; border: 0; border-radius: 8px; background: #1F1C19; color: #FAF8F3; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 16px; font-weight: 600; cursor: pointer">Tiếp tục</button>
+      <p style="margin: 0; min-height: 36px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #5E574D">Được mời rồi? Mở link bạn nhận được.</p>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

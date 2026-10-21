@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Sửa thành viên — chạm để chọn</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#9E4526}a:hover{color:#7E361D}
+input::placeholder{color:#6E665B}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; box-sizing: border-box; background: #A9826F; color: #1F1C19; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <section role="dialog" aria-label="Sửa thành viên Na" style="position: absolute; left: 0; right: 0; top: 56px; bottom: 0; box-sizing: border-box; padding: 10px 20px 0; border-radius: 24px 24px 0 0; background: #FAF8F3; box-shadow: 0 -10px 30px -18px rgba(40,14,4,.5)">
+    <div aria-hidden="true" style="width: 36px; height: 4px; margin: 0 auto; border-radius: 2px; background: #D6CDBE"></div>
+    <div style="display: flex; align-items: center; gap: 12px; margin-top: 10px">
+      <span aria-hidden="true" style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: #EDE7DC; color: #4A443C; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center">N</span>
+      <h2 style="flex: 1; margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-weight: 400; font-size: 26px; letter-spacing: -0.4px">Na</h2>
+      <button type="button" aria-label="Đổi tên" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 0; background: transparent; color: #5E574D; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"></path><path d="M13.5 6.5l4 4"></path></svg></button>
+      <button type="button" style="min-height: 44px; padding: 0 8px; border: 0; background: transparent; color: #9E4526; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 16px; font-weight: 600; cursor: pointer">Xong</button>
+    </div>
+
+    <div role="group" aria-label="Nhóm tuổi" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; margin-top: 14px; padding: 4px; border-radius: 10px; background: #F0EBE2">
+      <sc-for list="{{ages}}" as="a" hint-placeholder-count="3">
+        <button type="button" aria-pressed="{{a.pressed}}" onClick="{{a.pick}}" style="height: 40px; border: 0; border-radius: 7px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; cursor: pointer; background: {{a.bg}}; color: {{a.fg}}; font-weight: {{a.weight}}; box-shadow: {{a.shadow}}">{{a.label}}</button>
+      </sc-for>
+    </div>
+
+    <div role="group" aria-label="Loại khẩu vị" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; margin-top: 18px; padding: 4px; border-radius: 10px; background: #F0EBE2">
+      <sc-for list="{{kinds}}" as="k" hint-placeholder-count="3">
+        <button type="button" aria-pressed="{{k.pressed}}" onClick="{{k.pick}}" style="height: 40px; border: 0; border-radius: 7px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; cursor: pointer; background: {{k.bg}}; color: {{k.fg}}; font-weight: {{k.weight}}; box-shadow: {{k.shadow}}">{{k.label}}</button>
+      </sc-for>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px">
+      <sc-for list="{{chips}}" as="t" hint-placeholder-count="14">
+        <button type="button" onClick="{{t.toggle}}" aria-pressed="{{t.pressed}}" style="height: 40px; box-sizing: border-box; padding: 0 14px; border-radius: 999px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; cursor: pointer; border: 2px {{t.line}} {{t.border}}; background: {{t.bg}}; color: {{t.fg}}; font-weight: {{t.weight}}">{{t.name}}</button>
+      </sc-for>
+    </div>
+
+    <div style="display: flex; gap: 8px; margin-top: 14px">
+      <label for="m3-add" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Món khác</label>
+      <input id="m3-add" value="{{draft}}" onChange="{{onType}}" onKeyDown="{{onKey}}" placeholder="Món khác…" style="flex: 1; min-width: 0; height: 48px; box-sizing: border-box; padding: 0 14px; border: 1px solid #C9BFB0; border-radius: 8px; background: #FFFFFF; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 16px; color: #1F1C19">
+      <button type="button" onClick="{{addDraft}}" style="flex: none; height: 48px; padding: 0 16px; border: 1px solid #D6CDBE; border-radius: 8px; background: #FFFFFF; color: #1F1C19; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; font-weight: 600; cursor: pointer">Thêm</button>
+    </div>
+
+    <div style="position: absolute; left: 20px; right: 20px; bottom: 24px; display: flex; justify-content: center">
+      <button type="button" style="min-height: 44px; padding: 0 12px; border: 0; background: transparent; color: #A8352A; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; font-weight: 600; cursor: pointer">Xóa khỏi nhà</button>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const s = Object.assign({ age: 'child', kind: 'dislike', draft: '', sel: { 'trứng': 'like', 'bông cải': 'dislike', 'hành': 'dislike' }, extra: [] }, this.state || {});
+    const set = (patch) => this.setState(Object.assign({}, s, patch));
+    const FOODS = ['cá', 'tôm', 'cua', 'trứng', 'thịt bò', 'thịt gà', 'thịt heo', 'rau', 'bông cải', 'hành', 'nấm', 'ớt cay', 'đậu phộng', 'sữa'];
+    const KIND = { like: 'Thích', dislike: 'Không ăn', allergy: 'Dị ứng' };
+    const allergy = s.kind === 'allergy';
+    const toggle = (name) => {
+      const sel = Object.assign({}, s.sel);
+      if (sel[name] === s.kind) delete sel[name]; else sel[name] = s.kind;
+      set({ sel: sel });
+    };
+    const addDraft = () => {
+      const v = (s.draft || '').trim().toLowerCase();
+      if (!v) return;
+      const sel = Object.assign({}, s.sel);
+      sel[v] = s.kind;
+      const known = FOODS.indexOf(v) >= 0 || s.extra.indexOf(v) >= 0;
+      set({ sel: sel, extra: known ? s.extra : s.extra.concat([v]), draft: '' });
+    };
+    const count = (k) => Object.keys(s.sel).filter((n) => s.sel[n] === k).length;
+    const seg = (on, danger) => ({
+      bg: on ? '#FFFFFF' : 'transparent',
+      fg: on ? (danger ? '#A8352A' : '#1F1C19') : '#5E574D',
+      weight: on ? 600 : 500,
+      shadow: on ? '0 1px 3px rgba(31,28,25,.14)' : 'none',
+      pressed: on ? 'true' : 'false'
+    });
+    return {
+      ages: [['child', 'Trẻ em'], ['adult', 'Người lớn'], ['senior', 'Cao tuổi']].map(([id, label]) =>
+        Object.assign({ label: label, pick: () => set({ age: id }) }, seg(s.age === id, false))),
+      kinds: ['like', 'dislike', 'allergy'].map((k) => {
+        const n = count(k);
+        return Object.assign({ label: n ? KIND[k] + ' ' + n : KIND[k], pick: () => set({ kind: k, draft: '' }) }, seg(s.kind === k, k === 'allergy'));
+      }),
+      chips: FOODS.concat(s.extra).map((name) => {
+        const here = s.sel[name] === s.kind;
+        const elsewhere = !!s.sel[name] && !here;
+        return {
+          name: name,
+          pressed: here ? 'true' : 'false',
+          toggle: () => toggle(name),
+          line: elsewhere ? 'dashed' : 'solid',
+          border: here ? (allergy ? '#A8352A' : '#1F1C19') : (elsewhere ? '#D6CDBE' : '#F0EBE2'),
+          bg: here ? '#FFFFFF' : (elsewhere ? 'transparent' : '#F0EBE2'),
+          fg: here && allergy ? '#A8352A' : (elsewhere ? '#6E665B' : '#1F1C19'),
+          weight: here ? 600 : 400
+        };
+      }),
+      draft: s.draft,
+      onType: (e) => set({ draft: e.target.value }),
+      onKey: (e) => { if (e.key === 'Enter') addDraft(); },
+      addDraft: addDraft
+    };
+  }
+}
+</script>
+</body>
+</html>

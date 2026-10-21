@@ -1,6 +1,6 @@
 # Phase 1 — Household
 
-Trạng thái: ⬜ chưa làm (bản nháp 2026-10-19, chờ duyệt) · Ước tính: 1,5 tuần (~30 giờ).
+Trạng thái: 🟨 đang làm · Ước tính: 1,5 tuần (~30 giờ).
 
 ## Mục tiêu
 
@@ -18,7 +18,7 @@ Multi-tenant (nhiều nhà trong một database), FastAPI dependency lồng nhau
 ## Task (theo thứ tự dependency)
 
 ### 1.1 Hình mẫu các màn Phase 1
-- [ ] `impeccable shape` theo `PRODUCT.md`, `DESIGN.md`: tạo nhà (onboarding), màn Nhà (thành viên + khẩu vị), mời và tham gia, người dùng và vai trò. Ít chữ, thẻ, vừa một màn điện thoại.
+- [x] `impeccable shape` theo `PRODUCT.md`, `DESIGN.md`: tạo nhà (onboarding), màn Nhà (thành viên + khẩu vị), mời và tham gia, người dùng và vai trò. Ít chữ, thẻ, vừa một màn điện thoại. Duyệt 2026-10-21 (bố cục "Mâm cơm"); bản mô tả ở `.impeccable/surfaces/frontend-app-household-page-tsx.md`.
 - DoD: chủ dự án duyệt; bản sao trong `.impeccable/mocks/approved/`.
 
 ### 1.2 Bảng household

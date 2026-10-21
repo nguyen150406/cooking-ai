@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Người dùng và vai trò</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#9E4526}a:hover{color:#7E361D}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; box-sizing: border-box; background: #FAF8F3; color: #1F1C19; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <header style="padding: 48px 8px 0; display: flex; align-items: center">
+    <a href="#" aria-label="Quay lại Cài đặt nhà" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #1F1C19"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></a>
+  </header>
+  <h1 style="margin: 2px 20px 0; font-family: 'Source Serif 4', Georgia, serif; font-weight: 400; font-size: 30px; letter-spacing: -0.5px">Người dùng</h1>
+
+  <div style="margin: 20px 20px 0; border-radius: 12px; background: #F0EBE2">
+    <div style="display: flex; align-items: center; gap: 12px; min-height: 68px; padding: 0 14px; border-bottom: 1px solid #E2DACD">
+      <span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FAF8F3; font-size: 15px; font-weight: 600; color: #4A443C; display: flex; align-items: center; justify-content: center">M</span>
+      <span style="flex: 1; min-width: 0"><span style="display: block; font-family: 'Source Serif 4', Georgia, serif; font-size: 17px; font-weight: 500">Minh <span style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 13px; font-weight: 400; color: #5E574D">· bạn</span></span><span style="display: block; font-size: 13px; color: #5E574D; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">minh@example.com</span></span>
+      <span style="font-size: 14px; font-weight: 600">Chủ nhà</span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; min-height: 68px; padding: 0 6px 0 14px">
+      <span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FAF8F3; font-size: 15px; font-weight: 600; color: #4A443C; display: flex; align-items: center; justify-content: center">L</span>
+      <span style="flex: 1; min-width: 0"><span style="display: block; font-family: 'Source Serif 4', Georgia, serif; font-size: 17px; font-weight: 500">Lan</span><span style="display: block; font-size: 13px; color: #5E574D; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">lan@example.com</span></span>
+      <button type="button" onClick="{{openPicker}}" aria-haspopup="dialog" aria-label="{{roleAria}}" style="display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 8px; border: 0; background: transparent; color: #1F1C19; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer">{{roleLabel}}<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button>
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 20px; right: 20px; bottom: 32px; display: flex; justify-content: center">
+    <button type="button" style="min-height: 44px; padding: 0 12px; border: 0; background: transparent; color: #A8352A; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; font-weight: 600; cursor: pointer">Rời nhà</button>
+  </div>
+
+  <sc-if value="{{open}}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{closePicker}}" aria-hidden="true" style="position: absolute; inset: 0; background: rgba(31,28,25,.32)"></div>
+    <section role="dialog" aria-label="Vai trò của Lan" style="position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; padding: 10px 20px 28px; border-radius: 24px 24px 0 0; background: #FAF8F3; box-shadow: 0 -10px 30px -18px rgba(31,28,25,.5)">
+      <div aria-hidden="true" style="width: 36px; height: 4px; margin: 0 auto; border-radius: 2px; background: #D6CDBE"></div>
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px">
+        <h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-weight: 400; font-size: 22px; letter-spacing: -0.3px">Vai trò của Lan</h2>
+        <button type="button" onClick="{{closePicker}}" style="min-height: 44px; padding: 0 4px; border: 0; background: transparent; color: #9E4526; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 16px; font-weight: 600; cursor: pointer">Xong</button>
+      </div>
+      <div role="radiogroup" aria-label="Vai trò" style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px">
+        <sc-for list="{{roles}}" as="r" hint-placeholder-count="3">
+          <button type="button" role="radio" aria-checked="{{r.checked}}" onClick="{{r.pick}}" style="display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 60px; box-sizing: border-box; padding: 10px 14px; border-radius: 12px; text-align: left; font-family: 'Be Vietnam Pro', system-ui, sans-serif; cursor: pointer; border: 2px solid {{r.border}}; background: {{r.bg}}; color: #1F1C19"><span style="font-size: 15px; font-weight: 600">{{r.label}}</span><span style="font-size: 13px; color: #5E574D">{{r.desc}}</span></button>
+        </sc-for>
+      </div>
+      <div style="display: flex; justify-content: center; margin-top: 8px">
+        <button type="button" style="min-height: 44px; padding: 0 12px; border: 0; background: transparent; color: #A8352A; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; font-weight: 600; cursor: pointer">Xóa Lan khỏi nhà</button>
+      </div>
+    </section>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showPicker":{"editor":"boolean","default":true,"section":"Xem trước"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const role = st.role || 'MEMBER';
+    const open = st.open === undefined ? (this.props.showPicker ?? true) : st.open;
+    const ROLES = [
+      ['OWNER', 'Chủ nhà', 'Đổi vai trò, xóa người khỏi nhà'],
+      ['ADMIN', 'Quản lý', 'Sửa thông tin nhà, tạo link mời'],
+      ['MEMBER', 'Thành viên', 'Dùng hằng ngày: kho, thực đơn, đi chợ']
+    ];
+    const label = ROLES.filter((r) => r[0] === role)[0][1];
+    return {
+      open: open,
+      roleLabel: label,
+      roleAria: 'Vai trò của Lan: ' + label + '. Đổi vai trò',
+      openPicker: () => this.setState({ open: true, role: role }),
+      closePicker: () => this.setState({ open: false, role: role }),
+      roles: ROLES.map(([id, l, desc]) => ({
+        label: l,
+        desc: desc,
+        checked: id === role ? 'true' : 'false',
+        border: id === role ? '#1F1C19' : '#F0EBE2',
+        bg: id === role ? '#FFFFFF' : '#F0EBE2',
+        pick: () => this.setState({ role: id, open: true })
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>
