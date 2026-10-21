@@ -22,7 +22,7 @@ Cách đọc:
 | Frontend auth | `@supabase/ssr` (session trong cookie); server component gọi FastAPI kèm Bearer | ADR-005 |
 | Đăng nhập | Đăng ký tự do; mã 6 số qua email (mặc định) hoặc mật khẩu; Gmail SMTP; Google tạm hoãn (0.7b) | ADR-008, ADR-009 |
 | Phân phối | Web app responsive + PWA trước mốc dogfood; chưa lên app store | ADR-006 |
-| Thiết kế | `impeccable` + Claude Design/Figma; hình mẫu được duyệt trước khi code UI | ADR-005, 007, 011 |
+| Thiết kế | `impeccable` + Claude Design/Figma; hình mẫu được duyệt trước khi code UI; `ui-ux-pro-max` chỉ để tra luật UX | ADR-005, 007, 011, 013 |
 | Deploy | Vercel (sin1) + Render free (Singapore) + Postgres Supabase qua Session pooler; Data API tắt; migrate lúc khởi động; chỉ deploy khi CI xanh | ADR-010 |
 | Household | API của nhà dưới `/households/{id}/…`; vào nhà bằng link mời; cài đặt nhà là cột; khẩu vị bằng chữ; RLS trên mọi bảng | ADR-012 |
 | Dữ liệu | Tiền `integer` VND; timestamp UTC, hiển thị `Asia/Ho_Chi_Minh`; mọi bảng của nhà có `household_id` + index | brief 36 |

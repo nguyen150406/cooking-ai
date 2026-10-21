@@ -1,6 +1,6 @@
 # ADR-005 — Frontend: auth qua @supabase/ssr, gọi backend từ server, quy trình thiết kế
 
-Ngày: 2026-10-13 · Trạng thái: chấp nhận
+Ngày: 2026-10-13 · Trạng thái: chấp nhận · Mục 4 về `ui-ux-pro-max` được thay bởi ADR-013
 
 ## Bối cảnh
 
